@@ -1,0 +1,1680 @@
+<!doctype html>
+<html lang="ru"><head><meta name="robots" content="noindex,nofollow,noarchive,nosnippet"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Доставки · ПРО ЦС</title><style>*{box-sizing:border-box}
+:root{--ink:#192e29;--muted:#62746f;--green:#006943;--deep:#064932;--bg:#f6f8f7;--line:#dfe6e2;--edge:#d4ded9;--soft:#ecf6f0;--active:#eef9f3;--orange:#934714;--page:1180px;--gutter:clamp(20px,4.3vw,80px);--row:clamp(65px,8vh,84px)}
+body,button,input,textarea,select{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.4;color:var(--ink)}
+body{margin:0;background:var(--bg);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,2.4vw,34px);letter-spacing:-.9px;line-height:1.22;font-weight:690}h2{font-size:19px;letter-spacing:-.36px;line-height:1.35;font-weight:640}h3{font-size:16px;margin:21px 0 7px;font-weight:650}p{color:#566a62;line-height:1.52}b,strong,.strong{font-weight:610}svg{flex-shrink:0;display:block}button{background:none;border:none;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:550;white-space:nowrap;line-height:1.25;color:inherit}button:disabled{cursor:default}input,textarea,select{background:white;border:1px solid var(--edge);border-radius:8px;padding:10px 12px;min-width:0}textarea{resize:vertical;display:block;width:100%}select{cursor:pointer}input::placeholder,textarea::placeholder{color:#73857e}
+:focus-visible{outline:3px solid #428d72;outline-offset:3px}
+button,input,select,.drow{transition:background .12s,border-color .12s,color .12s}
+.wrap{width:min(var(--page),100% - var(--gutter)*2);margin:0 auto}
+#top{border-bottom:1px solid var(--line);background:#fff}
+.top,.logo,nav,.identity,.warehouse,.spread,.pageTitle,.titlebuttons,.toolbar,.foot,.selectionText,.selname,.timeInput,.sect,.van,.result,.saved{display:flex;align-items:center}
+.top{height:70px;gap:56px}.logo{font-size:21px;font-weight:750;letter-spacing:-.75px;gap:10px;white-space:nowrap}.logo i{display:grid;grid-template-columns:repeat(2,7px);gap:3px;padding:8px;border-radius:10px;background:var(--green);transform:rotate(-6deg)}.logo i b{height:7px;background:#fff;border-radius:1.7px}.logo i b:last-child{background:#96e6b9}
+nav{gap:28px;align-self:stretch}nav button{height:100%;position:relative;color:#586b63;font-weight:550;gap:8px}nav button.active,nav button:hover,.green{color:var(--green)}nav .active:after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--green);border-radius:3px 3px 0 0}
+.identity{margin-left:auto;gap:17px}.warehouse{gap:8px;font-size:14px;color:#4f635b}.avatar{border-radius:50%;background:#dfede6;color:var(--deep);font-size:13px;font-weight:650;display:grid;place-items:center;width:34px;height:34px}.demo{border-radius:6px;color:#596b64;background:#f1f4f2;padding:4px 8px;font-size:12px}.demo:hover{background:#e2eee7}
+main{padding-bottom:116px}.pageTitle{justify-content:space-between;margin:clamp(24px,4vh,44px) 0 clamp(20px,3vh,30px);gap:17px}.smallgap{gap:13px}.pageTitle .icon{border:1px solid var(--edge);background:#fff;border-radius:9px;width:36px;height:36px;color:#374d43}
+.borderbtn,.primary,.picker,.timeInput{border-radius:9px;padding:0 16px;min-height:43px;background:#fff;border:1px solid var(--edge);font-size:14px;font-weight:555}
+.borderbtn:hover,.pageTitle .icon:hover,.picker:hover,.timeInput:hover{border-color:#9eb8ac;background:#fbfdfc}.primary{background:var(--green);border-color:transparent;color:#fff;padding-inline:20px;gap:14px;min-height:45px;font-size:15px;box-shadow:0 1px 2px #0e33240f}
+.primary:not(:disabled):hover{background:#005535}.primary:active{transform:translateY(1px)}.primary:disabled{background:#e6ece9;box-shadow:none;color:#718279}
+.link,.plain{color:var(--green);font-size:14px;gap:6px}.link:hover,.members:hover{color:#003f29;text-decoration:underline;text-underline-offset:3px}.icon{border-radius:7px;min-width:30px;height:30px;color:var(--muted)}.icon:hover{background:#e4eee8;color:var(--deep)}
+.toolbar{gap:12px;margin-bottom:17px}.search,.picker,.timeInput{display:flex;align-items:center;min-height:43px;gap:9px;position:relative;background:#fff;border:1px solid var(--edge);border-radius:9px;padding:0 13px}.search{max-width:415px;flex:1}.search input,.timeInput input{width:100%;font-size:14.5px;line-height:1.4;outline:none;border:none;padding:0;background:transparent;min-height:39px}.search:focus-within,.timeInput:focus-within,.picker:focus-within{border-color:#66a38a;box-shadow:0 0 0 3px #187d4b14}.search svg,.timeInput svg,.picker svg{color:var(--muted)}.picker{gap:10px;white-space:nowrap;font-weight:500}.picker select{opacity:0;position:absolute;inset:0;width:100%;height:100%;max-width:100%}
+.switch{margin-left:auto;display:inline-flex;gap:2px;background:#e9eeeb;border-radius:10px;padding:4px}.switch button{padding:9px 16px;font-size:14px;border-radius:7px;color:#54675f;font-weight:520}.switch button.on{background:white;color:#193e2f;font-weight:610;box-shadow:0 1px 3px #1f412417,0 0 0 1px #122e2105}.switch button:not(.on):hover{color:var(--green)}
+.listTable,.panel,.empty,.result{background:#fff;border-radius:15px;border:1px solid var(--line);box-shadow:0 2px 3px #273c3303;overflow:hidden}
+.drow{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(100px,.46fr) minmax(76px,.45fr) minmax(105px,.55fr) minmax(110px,.55fr) 68px;min-height:var(--row);align-items:center;cursor:pointer;text-align:right;font-size:15px}
+.drow+.drow{border-top:1px solid #e8edea}.drow:hover{background:#f8fbf9}.drow.picked{background:var(--active)}.drow.picked:hover{background:#e4f6ed}.rowmain{display:flex;gap:1px;align-items:center;text-align:left;min-width:0;align-self:stretch}.tickarea{display:grid;place-items:center;flex:none;width:62px;align-self:stretch;cursor:pointer}.cb{margin:0;-webkit-appearance:none;appearance:none;border:1.4px solid #aebfb7;accent-color:var(--green);background:#fff;cursor:pointer;display:grid;place-items:center;border-radius:5px;width:19px;height:19px;padding:0;flex-shrink:0}
+.cb:hover{border-color:var(--green)}.cb:checked,.cb:indeterminate{border-color:var(--green);background:var(--green)}.cb:checked:after{content:'';border:solid white;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg);width:4px;height:9px}.cb:indeterminate:after{content:'';width:10px;height:2px;background:white}
+.colhead,.colhead:hover{min-height:49px;cursor:default;background:#fbfcfb;font-size:13.5px;color:#607069;font-weight:540;border-bottom-color:var(--line)}.colhead label{cursor:pointer}.selectall{color:#455c51;font-size:14px}.colhead label:hover .selectall{color:var(--green)}.cellTitle{text-align:left;min-width:0;padding:9px 0}.cellTitle .strong{font-size:15.5px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;row-gap:2px;letter-spacing:-.12px}.sub,small{display:block;color:var(--muted);font-size:13.5px;margin-top:3px;line-height:1.35;font-weight:420}
+.hub,.issue,.state,.toggle{font-weight:530;letter-spacing:normal;color:var(--green);background:#e8f4ec;padding:3px 8px;font-size:12px;border-radius:6px;line-height:1.3}.hub{color:#366254;background:#e9f1ee}.picked .hub{background:#d9ece3}.issue,.state.draft{color:var(--orange);background:#fff1de}.amber{color:var(--orange)}
+.chev{display:flex;justify-content:center;margin-left:10px}.chev .icon{height:36px;width:36px}.filterrow{margin-bottom:13px}.toggle{font-size:14px;padding:7px 10px}.individual .colCount{font-size:14px}.empty{padding:70px 20px;text-align:center}.empty h2{margin-bottom:20px}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #dfe7e2;z-index:3;box-shadow:0 -4px 20px #142b2106;padding-bottom:env(safe-area-inset-bottom)}
+.foot{min-height:81px;justify-content:space-between;gap:15px}.selectionText{gap:16px}.selectionText strong,.selname .link{font-size:16px;font-weight:630}.selectionText>span{font-size:14px;color:#5a6c64}.selname{gap:3px}.selectionText em{font-style:normal;color:#9daaa4;margin:0 4px}.extra{color:#825326;font-size:13px;margin-left:20px}
+.saved{gap:7px;font-size:13.5px;color:#61756d}
+.layout{display:grid;grid-template-columns:1.17fr 1fr;gap:22px;align-items:start}.sect,.spread{justify-content:space-between;gap:10px}.route{padding:23px 26px}.track{padding:13px 0 12px}.stop{position:relative;display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:15px;min-height:clamp(57px,7.27vh,77px)}
+.stop:not(:last-child):before{content:'';width:1.5px;background:#d7e6dd;position:absolute;left:14px;top:50%;height:100%}.number{position:relative;display:grid;place-items:center;border-radius:50%;border:1px solid #cfe1d7;background:#f4f9f6;box-shadow:0 0 0 4px white;color:var(--deep);width:29px;height:29px;font-size:13px;font-weight:600}.start .number{background:var(--green);color:white;border-color:transparent}
+.members{font-size:14px;display:flex;align-items:center;gap:8px;font-weight:470;color:#50645a;justify-content:flex-end;min-height:39px}.members svg{color:#748b7e}.stop .sub{font-size:13px;margin-top:2px}.addlink{border-top:1px solid var(--line);width:100%;justify-content:flex-start;padding:18px 0 0}.muted{color:var(--muted);font-size:13px}
+.specs{padding:0 25px}.specs>div{padding:clamp(17px,2.6vh,27px) 0}.specs>div+div{border-top:1px solid var(--line)}.picktime{display:flex;margin-top:16px;gap:12px}.picktime .picker{flex:1}.picktime .picker svg:last-of-type{margin-left:auto}.timeInput{width:128px}.timeInput input{font-size:16px;font-weight:560}
+.metrics{display:flex;margin-top:11px;gap:0;align-items:baseline;flex-wrap:wrap}.metrics b{font-size:clamp(18px,1.54vw,23px);line-height:1.23;letter-spacing:-.5px;font-weight:620}.metrics b+b{margin-left:clamp(14px,1.4vw,24px);padding-left:clamp(14px,1.4vw,24px);border-left:1px solid var(--line)}
+.van{gap:15px;margin-top:16px}.vanIcon,.doneicon{display:grid;place-items:center;flex:none;width:46px;height:46px;background:#e7f4ed;color:var(--green);border-radius:11px}.van .strong{font-size:16px}.clientline,.lineTitle,.note,small,.sheet p{overflow-wrap:anywhere}.clientline,.lineTitle,.note{margin-top:11px;color:#43594e;overflow-wrap:anywhere}.note{font-size:14px}.warn{display:flex;color:#944111;gap:10px;align-items:center}.result{padding:19px 23px;margin-bottom:20px;gap:17px;background:#edf8f1;border-color:#cfe7d7}.doneicon{border-radius:50%;background:var(--green);color:white}.result p{margin-top:2px;font-size:14px}.result button{margin-left:auto}
+.overview{padding:0}.tripline{width:100%;padding:24px;display:grid;grid-template-columns:1fr 1.3fr 1fr 1.8fr 1fr 18px;gap:14px;text-align:left;white-space:normal}.tripline:hover,.item:hover{background:#f8fbf9}.tripline+.tripline{border-top:1px solid var(--line)}.state{font-size:13px;justify-self:start;padding:6px 11px}
+body:has(dialog[open]){overflow:hidden}dialog{border:none;max-width:min(565px,100% - 24px);border-radius:18px;width:100%;padding:0;color:var(--ink);box-shadow:0 15px 70px #112c2426;max-height:min(90vh,850px);max-height:min(90dvh,850px)}dialog.wide{max-width:min(800px,100% - 24px)}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:rgba(15,35,27,.32)}
+.dh,.df,.item,.reorder,.skip>div,.example{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dh,.df{padding:18px 24px;background:white}.dh h2{font-size:22px}.db{overflow:auto;overscroll-behavior:contain;padding:0 24px 18px}.df{justify-content:flex-end;border-top:1px solid var(--line);padding-block:15px}.df button{min-height:42px}
+.db p{font-size:14.5px;margin-bottom:14px}.example{margin-top:9px}.counts{margin-top:18px;font-weight:560}.skip{background:#faf6ef;border-radius:10px;padding:13px 16px;margin-top:13px;font-size:14px;color:#794520}.skip div{margin-top:8px;overflow-wrap:anywhere}.skip div span:last-child{text-align:right}.db .spread{color:var(--muted);font-size:14px;margin-bottom:14px}.item,.reorder{width:100%;font-size:14px;padding:12px 0;text-align:left;border-top:1px solid #e7ece9;cursor:pointer;white-space:normal;gap:12px}.item small{font-size:12.5px;margin-top:4px}.amount{margin-left:auto;text-align:right;white-space:nowrap}.fields{display:grid;gap:17px;grid-template-columns:1fr 1fr}.clientFields{grid-template-columns:1fr}.field{display:grid;grid-template-columns:100%;gap:6px;font-weight:550;color:#445b51;font-size:14px}.inner{margin:0 0 15px;max-width:none}.item select,.config input:not(.cb){padding:8px 11px;font-size:14px}.reorder>span{margin-right:auto}.reorder{padding:6px 0;cursor:auto}.models{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.model{border:1px solid var(--line);border-radius:10px;padding:13px 10px;display:flex;gap:9px;cursor:pointer;font-size:14px}.model input{align-self:start;margin:3px 0 0;accent-color:var(--green);min-width:14px;padding:0}.model:has(input:checked){background:var(--active);border-color:var(--green);color:var(--green)}.model:has(input:disabled){opacity:.55;cursor:default}.model small{font-size:12px}.config{display:grid;grid-template-columns:1fr 88px 87px;gap:10px;align-items:center;padding:7px 0;text-align:center}.config>span:first-child{text-align:left}.config input{justify-self:center;width:70px}.config input.cb{width:19px}.config+.config{border-top:1px solid #ecf1ee}.notes{margin-top:18px}.reset{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+#toast{display:none;position:fixed;bottom:102px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:10px;padding:12px 18px;font-size:14px;max-width:92vw;min-width:max-content;z-index:4;pointer-events:none}#toast.visible{display:block}
+.sheet table{width:100%;border-collapse:collapse;font-size:14px}.sheet td,.sheet th{border-bottom:1px solid var(--line);padding:9px;text-align:left;font-size:13px}.sheet p{margin:10px 0}#print{display:none}
+@media(min-width:1000px) and (max-height:850px){.top{height:61px}.pageTitle{margin-block:21px 19px}.route{padding:18px 23px}.stop{min-height:54px}.cellTitle{padding-block:6px}.specs>div{padding:17px 0}.foot{min-height:72px}.addlink{padding-top:13px}.track{padding-block:8px}.van,.picktime{margin-top:12px}.drow:not(.colhead){min-height:clamp(60px,8.5vh,72px)}}
+@media(max-width:1050px){:root{--gutter:24px}.top{gap:35px}.layout{grid-template-columns:1.1fr 1fr;gap:15px}.specs{padding:0 18px}.route{padding-inline:18px}.stop{gap:10px}.stop .cellTitle .strong{font-size:14.5px}.tripline{font-size:14px;padding:17px}.switch button{padding-inline:13px}.drow{grid-template-columns:minmax(0,1.6fr) 118px 80px 110px 110px 50px}.tickarea{width:50px}.chev{margin-left:0}}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.top{gap:25px}.warehouse{display:none}.pageTitle{margin-block:20px}.toolbar{flex-wrap:wrap;gap:10px}.search{max-width:none}.switch button{font-size:13px;padding:9px 11px}.drow{grid-template-columns:minmax(0,1fr) 104px 65px 86px 89px 44px}.tripline{grid-template-columns:1fr 1fr 1fr}.tripline>svg{display:none}.stop{min-height:52px}.specs>div{padding:16px 0}.route{padding-block:18px}.cellTitle{padding-block:7px}.members{font-size:13px}.foot{min-height:74px}.selectionText{gap:5px;flex-wrap:wrap}.selectionText>span{display:block;width:100%}.extra{margin:0 0 0 5px}}
+@media(max-width:720px){:root{--gutter:16px}.top{height:60px;gap:22px}.logo{font-size:17px;gap:7px}.logo i{padding:6px;gap:3px;border-radius:7px;grid-template-columns:repeat(2,6px)}.logo i b{height:6px}nav{gap:15px}nav button{font-size:14px}nav svg,.avatar{display:none}.identity{gap:6px}.demo{font-size:11px;padding-inline:6px}.toolbar{display:grid;grid-template-columns:1fr auto;gap:10px;margin-bottom:13px}.search{grid-column:span 2}.picker{align-self:stretch;padding:0 9px;gap:6px;font-size:13px;min-height:38px;justify-content:center}.switch button{padding-inline:9px;font-size:12.5px}.switch{padding:3px}.drow{grid-template-columns:1fr 88px 36px;font-size:14px;min-height:66px}.drow>.kgs,.drow>.places,.drow>.cube{display:none}.colhead{min-height:44px;font-size:12px}.cellTitle .strong{font-size:14px}.sub,.individual .colCount{font-size:12px}.tickarea{width:40px}.hub{padding:2px 4px;font-size:10px}.colhead .selectall{font-size:13px}.primary{font-size:14px;gap:7px;padding:0 13px}.selectionText strong,.selname .link{font-size:14px}.selectionText>span{font-size:12px}.selname button.icon{height:21px;min-width:21px}.foot{gap:7px;min-height:76px;padding:10px 0}.selectionText em{margin:0}.saved{font-size:0;gap:0}.pageTitle h1{font-size:25px}.borderbtn{padding-inline:12px;min-height:39px;font-size:13px}.titlebuttons button svg{width:16px}.stop{gap:6px;grid-template-columns:26px minmax(0,1fr) auto}.number{width:24px;height:24px;font-size:12px}.stop:not(:last-child):before{left:11px}.stop .cellTitle .strong{font-size:14px}.stop .sub,.members{font-size:12px}.members{gap:1px}.result{flex-wrap:wrap}.doneicon{width:31px;height:31px}.result .link{margin:0}.dh,.df{padding:14px}.db{padding-inline:14px}.dh h2{font-size:20px}.item{gap:7px}.item small{font-size:11px}.model{flex-direction:column;gap:5px;padding:9px;font-size:12px}.model small{font-size:11px}.models{gap:6px}.timeInput{width:103px;padding:0 9px}.picktime{gap:7px}.config{font-size:13px;grid-template-columns:1fr 73px 76px}.tripline{grid-template-columns:1fr 1fr;gap:10px}.tripline span:nth-child(4){display:none}.metrics b+b{margin-left:10px;padding-left:10px}.route{padding-inline:14px}.warn{font-size:13px}.warn+.primary{white-space:normal}.sheet{min-width:550px}.extra{display:block;margin-left:0}}
+@media(max-width:460px){.toolbar .picker svg:first-child{display:none}.toolbar .picker{font-size:12px;padding:0 5px;gap:2px}.switch button{font-size:12px;padding-inline:7px}.top{gap:14px}.drow{grid-template-columns:minmax(0,1fr) 75px 32px}.hub{display:none}.cellTitle{overflow-wrap:anywhere}.metrics b{font-size:16px}.foot .primary{font-size:13px;gap:5px;padding:0 11px}.selectionText span{font-size:11px}.specs{padding-inline:14px}.picker span{white-space:normal}.models{grid-template-columns:repeat(3,minmax(0,1fr))}.model{padding-inline:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{overflow:visible!important;background:white}body>*:not(#print),dialog::backdrop{display:none!important}#print{display:block}.sheet{min-width:0}.sheet table tr{break-inside:avoid}body:has(dialog[open]){overflow:visible}}
+
+main{padding-bottom:0}footer{position:sticky;margin-top:22px;bottom:0;box-shadow:none;background:#fff;border-block:1px solid var(--line);z-index:3}
+/* Keep the arrow clear of the border and the selected label. */
+@media (forced-colors: none) {
+  .way select[data-dest], .field select {
+    -webkit-appearance:none;
+    appearance:none;
+    padding-right:36px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23445b51' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;
+    background-position:right 9px center;
+    background-size:16px 16px;
+  }
+}
+:root{--row:clamp(57px,7.3vh,76px)}.pageTitle{margin-block:clamp(19px,3.1vh,32px) 20px}.pageName,.btns,.sourceLabel,.inlineInfo,.routeActions,.responseTop,.distCount>div{display:flex;align-items:center;gap:12px}.pageName{gap:20px}.titlebuttons{gap:10px}.wh{min-height:36px;font-weight:510;color:#43594e;background:transparent;padding-inline:11px;border-color:#d6e0db}.demo{padding:7px 10px;color:#465b52;font-size:13px;font-weight:530;gap:6px}.drow:not(.colhead){min-height:var(--row)}.drow .cellTitle{padding-block:7px}.colhead{min-height:44px}.foot{min-height:72px}
+.inlineInfo{font-size:14px;color:#1c5d44;padding:13px 15px;background:#e6f4ea;border:1px solid #d5e9dd;border-radius:10px;margin-bottom:16px}.inlineInfo>div{flex:1}
+.distHeading .sect{flex-wrap:wrap}.bulkHeader{margin:12px 0}.bulkHeader h3{margin:0}.distlayout{grid-template-columns: minmax(0,1.9fr) minmax(305px,.93fr)}.distHeading{padding:21px 23px 16px}.distHeading p{font-size:14px;margin-top:6px}.distRow{display:grid;grid-template-columns:1.55fr .73fr 1fr;gap:16px;padding:10px 23px;align-items:center;border-top:1px solid #e8edea;min-height:59px}.distRow .sub{font-size:13px;margin-top:1px}.qty{color:#506359;font-size:14px}.way select{padding:8px 11px;width:100%;font-weight:500;min-width:190px;font-size:14px}.way .via{color:#005d3e;border-color:#a9d8bd;background:#f1faf5}.sidePanel{padding:21px 22px}.sourceLabel{color:var(--muted);gap:8px;font-size:14px;margin-bottom:12px}.sidePanel p,.sidePanel .proof{margin-top:5px;font-size:14px}.distCount{margin:19px 0 16px;border-top:1px solid var(--line);padding-top:18px}.distCount>div{justify-content:space-between;margin-top:13px;font-size:14.5px}.distCount span{color:#52675f}.sideStack>.borderbtn{width:100%;margin-top:12px}.pickupTotal{background:var(--soft);border-radius:8px;margin-top:14px;padding:14px}.pickupTotal p{margin:4px 0 8px}
+.routeActions{border-top:1px solid var(--line);justify-content:space-between;padding-top:16px}.backinfo{margin-top:13px;color:var(--green);font-size:14px}.btns{flex-wrap:wrap;gap:9px}.multi>div{width:100%}.multi p{margin-top:5px}.result button{margin-left:0}.responseTop{justify-content:space-between;flex-wrap:wrap}.multi .simulator{margin-top:13px}.result.alert{background:#fff8ed;border-color:#efdfc3}.pairs{margin:15px 0 7px;font-size:14px}.pairs>div{display:grid;grid-template-columns:1.1fr 1fr 1fr;padding:9px 0;gap:17px;border-top:1px solid #172e281c}.pairs>div>*{overflow-wrap:anywhere}.pairs strong{color:var(--green)}.alert .pairs strong{color:#8f420d}.btns .primary,.btns .borderbtn{min-height:40px;font-size:14px}.item input[type=radio]{accent-color:var(--green)}
+#research{padding-bottom:30px;margin-top:24px}.notesBox{border-top:1px solid #d5deda;padding:13px 0}.notesBox summary{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14px;list-style:none;color:#405d53;font-weight:600;max-width:max-content;padding:3px 0}.notesBox summary::-webkit-details-marker{display:none}.notesBox[open] summary svg:last-child{transform:rotate(180deg)}.notesBox .points{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:32px;margin-top:13px}.points>div{padding-right:7px}.points b{font-size:14px;color:#2d4d40}.points p{font-size:14px;color:#50645c;margin:5px 0 7px;line-height:1.42}.points small{font-size:12px;color:#607269}.notesBox.inlineNotes{margin-top:16px;padding:11px 0 0}.inlineNotes .points{grid-template-columns:1fr;gap:10px}.inlineNotes summary{font-size:13px}.inlineNotes .points p{font-size:13px}.item span{overflow-wrap:anywhere}
+@media(min-width:1000px) and (max-height:850px){.top{height:59px}.toolbar{margin-bottom:13px}.pageTitle{margin-block:18px 16px}.distRow{padding-block:7px;min-height:55px}.newpage .stop{min-height:53px}.drow:not(.colhead){min-height:56px}.drow .cellTitle{padding-block:6px}footer{margin-top:16px}.foot{min-height:68px}.distHeading{padding-block:15px 11px}.points p{font-size:13px}}
+@media(max-width:980px){.distlayout{grid-template-columns:1fr}.sideStack{grid-row:1;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}.sideStack .borderbtn{margin:0}.sidePanel{display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;padding:15px}.sourceLabel,.sidePanel p{margin:0}.sidePanel .distCount{display:none}.sidePanel h2{font-size:16px}.pageName{gap:10px}.titlebuttons .borderbtn{padding-inline:10px}.notesBox .points{gap:15px}}
+@media(max-width:800px){.pageName{flex-wrap:wrap}.listpage .pageTitle{align-items:flex-start;flex-wrap:wrap;gap:11px}.notesBox .points{grid-template-columns:1fr;gap:14px}.titlebuttons{flex-wrap:wrap}.distRow{grid-template-columns:1fr auto;gap:6px 12px;padding:11px 14px}.way{grid-column:span 2}.way select{width:100%}.distHeading{padding:14px}.sideStack{display:flex;flex-direction:column;align-items:stretch}.distlayout{gap:12px}.responseTop,.multi .btns{align-items:flex-start}.pairs>div{font-size:12px;gap:5px}.routeActions .link{font-size:13px}.item select{max-width:45%}.result .btns{flex-wrap:wrap}.identity .avatar{display:none}}
+@media(max-width:570px){.top{gap:13px}.top .demo{font-size:0;gap:0;padding:7px}.demo svg{width:18px;height:18px}.listpage .pageName{width:100%;justify-content:space-between;gap:6px}.listpage .titlebuttons{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}.wh{gap:5px;font-size:12px;padding:0 6px}.titlebuttons .borderbtn{padding:0 6px;font-size:12.5px}.selectionText{gap:3px}.foot{padding-block:9px;min-height:68px}.foot .primary{white-space:normal;max-width:55%}.routeActions{gap:4px;flex-wrap:wrap}.result{padding:15px}.route .strong .hub{display:inline}.overview .tripline{grid-template-columns:1fr 1fr}.pageTitle .saved{flex-shrink:0}.pageTitle .smallgap{min-width:0}.pageTitle .smallgap h1{font-size:22px}.wh svg:first-child{display:none}.titlebuttons button svg{flex-shrink:0}.extra{display:block}.toolbar .picker{min-width:0}.switch button{padding-inline:7px}.notesBox{padding-top:11px}.btns button{white-space:normal}footer{margin-top:12px}#research{margin-top:15px}.members{max-width:95px;white-space:normal;line-height:1.35}.tripline span:nth-child(4){display:block;font-size:13px}.tripline .state{grid-column:span 2}.tripline span{overflow-wrap:anywhere}}
+
+.routeTitle{flex-wrap:wrap}
+.routeTitle .link{margin-left:auto}
+.returnDraft,.relation,.relation>div,.returnLabel,.backPlace,.backCheck,.backModes label,.receiptActions{display:flex;align-items:center;gap:10px}
+.receiptActions,.receiptTitle,.relation,.relation>div{flex-wrap:wrap}
+.receiptActions .returnBtn,.returnLabel{color:var(--green);border-color:#b6d6c6}
+.returnLabel{font-size:14px;font-weight:550}
+.returnDraft{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.returnDraft .link{white-space:normal;text-align:left;justify-content:flex-start}
+.relation{margin:-6px 0 18px;font-size:14px;color:#586b63;justify-content:space-between}
+.relation>div{gap:6px 14px}
+.relation .subtle,.removeReturn{color:#8e4934}
+.backDialog{max-width:min(626px,100% - 24px)}
+.backModes{display:grid;grid-template-columns:1fr 1fr;border-radius:10px;background:#edf2ef;padding:4px;gap:4px;margin-bottom:12px}
+.backModes label{cursor:pointer;justify-content:center;min-height:36px;border-radius:7px;position:relative;font-size:14px;font-weight:540;text-align:center;padding:4px}
+.backModes input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.backModes label:has(:checked){background:white;box-shadow:0 1px 3px #162b1c20;color:var(--green);font-weight:620}
+.backModes label:has(:focus-visible){outline:2px solid var(--green)}
+.backPlace{font-size:14px;padding:12px 14px;border:1px solid #dce8e1;background:#f3f8f5;border-radius:10px;gap:12px}
+.backPlace small{margin:0 0 2px;font-size:13px}
+.backPlace svg{color:var(--green)}
+.returnHeading{margin:19px 0 11px}.returnHeading h3{margin:0}
+.backCheck{font-size:15px;cursor:pointer;padding:13px 0;font-weight:540}
+.backRow{border-block-start:1px solid var(--line)}
+.backRow fieldset{margin:0;padding:0 0 15px 29px;border:0;min-inline-size:0}
+.backRow fieldset:not([hidden]){display:grid;grid-template-columns:minmax(0,2fr) minmax(0,.72fr) minmax(0,1fr) minmax(0,1.12fr);gap:10px}
+.backRow .field{font-size:13px;font-weight:510;gap:5px}
+.backRow input:not(.cb){padding:9px 10px;font-size:14px;width:100%}
+.backRow input::-webkit-inner-spin-button{appearance:none}
+#backSum{border-top:1px solid var(--line);padding-top:13px;font-size:14px;color:#405d53}
+.removeReturn{margin-top:13px}
+.stop .backNote{color:var(--green);overflow-wrap:anywhere;line-height:1.42}
+.sheet .returnLoad{font-size:12px;color:#38564a;overflow-wrap:anywhere}
+@media(max-width:720px){
+.receiptTitle{gap:12px}.receiptActions{gap:6px}.receiptActions .borderbtn{font-size:13px;padding:0 9px}.receiptActions svg{width:15px}
+.backRow fieldset:not([hidden]){padding-left:0;grid-template-columns:.8fr 1fr 1fr;gap:8px}.backRow .field:first-child{grid-column:span 3}
+.returnHeading h3{font-size:15px}.returnHeading .link{font-size:13px}
+.backModes label,.backCheck,.backPlace{font-size:13px}
+.backRow input:not(.cb){font-size:16px;padding:8px}.backRow .field{font-size:12px}
+.backDialog .df button{white-space:normal}.backDialog .df{gap:8px}.backDialog .df .primary{flex:1}
+.relation{margin:0 0 14px}.returnDraft{margin-top:12px;padding-top:12px}
+}
+@media(max-width:460px){.receiptActions button svg{display:none}.receiptActions .borderbtn{font-size:12px;padding:0 7px}.returnLabel{font-size:13px}.backCheck{font-size:14px}.receiptActions{width:100%}.receiptActions button{flex:1;white-space:normal}}
+
+
+.routeActions{flex-wrap:wrap;gap:8px 15px}
+.routeActions .link{min-height:26px;white-space:normal;text-align:left}
+.returnDraft{margin-top:11px;padding-top:12px}
+.returnDraft .link{min-height:27px}
+@media(max-width:460px){.routeActions .link{font-size:13px}.returnDraft .link{font-size:14px}.sheet td{overflow-wrap:anywhere}}
+
+.stock{--line:#dce5df}
+.stock .pageTitle{margin-bottom:13px}
+.states{display:flex;align-items:center;gap:26px;border-bottom:1px solid var(--line);margin:0 0 17px}
+.states button{color:#5d7068;padding:10px 0 12px;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:14px;gap:7px}
+.states button span{font-size:12px;padding:2px 6px;border-radius:6px;background:#e8eeea;color:#466058;font-weight:550}
+.states button.selected{border-color:var(--green);color:var(--green)}
+.states .selected span{background:#d9efe1;color:var(--green)}
+.states button:hover{color:var(--green)}
+.searchLine,.lineTools,.tokens,#pills,.scheck,.rowTop,.fold summary,.historyLine,.remember,.rowOpen,.miniSort{display:flex;align-items:center;gap:10px}
+.searchLine .search{max-width:none;flex:1;min-width:0}
+.searchLine .borderbtn,.searchLine .picker{min-height:42px}
+.lineTools,.rowTop,.fold summary{justify-content:space-between}
+.lineTools{margin:13px 0 12px}
+.miniSort{position:relative;font-size:13px;gap:5px;color:#51655b}
+.miniSort select{position:absolute;inset:0;opacity:0;width:100%;height:100%}
+.miniSort:focus-within{outline:2px solid var(--green)}
+.stock .switch button{padding:7px 14px;font-size:13px}
+.tokens,#pills{gap:7px;flex-wrap:wrap}
+#pills:not(:empty){margin-top:12px}
+.tokens label,.activeFilter{position:relative;cursor:pointer;background:white;border:1px solid var(--edge);font-size:14px;padding:8px 12px;border-radius:9px}
+.tokens input{opacity:0;position:absolute;inset:0;cursor:pointer;width:100%;height:100%;margin:0}
+.tokens label:has(input:checked),.activeFilter{color:#005532;border-color:#76b592;background:#edf9ef}
+.tokens label:has(input:checked):before{content:'✓ ';font-weight:600}
+.tokens label:has(input:focus-visible){outline:2px solid #228a58}
+.remember{font-size:14px;margin-top:22px}
+.srow{display:grid;grid-template-columns:52px minmax(0,1.8fr) minmax(108px,.6fr) minmax(91px,.46fr) minmax(130px,.84fr) 110px;align-items:center;font-size:14px;min-height:62px;padding:8px 16px 8px 0}
+.individual .srow{grid-template-columns:52px minmax(0,2fr) minmax(90px,.55fr) minmax(102px,.58fr) minmax(125px,.8fr) minmax(119px,.72fr);min-height:76px}
+.srow+.srow{border-top:1px solid #e8edea}.srow[data-row]{cursor:pointer}.srow[data-row]:hover{background:#f9fbfa}.srow.picked{background:#edf8f1}.srow.picked:hover{background:#e8f4ec}
+.srow small{font-size:13px;line-height:1.35}.smark,.scheck{display:flex;align-items:center;justify-content:center;align-self:stretch;color:#526b60}
+.smark .scheck{width:100%;cursor:pointer}.sloc{min-width:0;overflow-wrap:anywhere;padding-right:10px}.sweight{text-align:right}.saction{text-align:right}.saction .link{font-size:13px;gap:4px;white-space:normal}
+.samount,.sdate{text-align:center}.samount b{font-weight:550}.sdate{color:#52685f}
+.rowOpen{font-size:15px;line-height:1.36;white-space:normal;overflow-wrap:anywhere;text-align:left;gap:8px;justify-content:flex-start;flex-wrap:wrap;row-gap:2px}.rowOpen small{margin:0;font-size:12px}.rowOpen:hover{color:#006943;text-decoration:underline;text-underline-offset:2px}
+.srow .rowService{font-size:12px}.srow em{color:#8e4709;font-size:12px;font-style:normal;padding-left:4px}
+.stable .shead{min-height:42px;background:#fafcfb;color:#536860;font-size:13px;font-weight:520}.shead .sloc{grid-column:span 2;padding-left:16px}
+.shead .scheck{justify-content:flex-start;cursor:pointer;gap:16px}.scheck .cb{flex-shrink:0}
+.srow .state{font-size:12px;padding:5px 7px}.state-active{background:#e8eff8;color:#315d83}.state-returned,.srow .reason{color:#8a501b}.state-returned{background:#fff1df}
+.stock .empty{padding:40px 18px}.empty .btns{justify-content:center}.stockFooter .foot{min-height:72px}
+.stockFooter .selectionText>span{line-height:1.5}
+.parcelDialog{max-width:min(630px,100% - 24px)}
+.rowTop{margin-bottom:14px;color:#445c52;font-size:14px}.rowTop b{font-weight:570;color:var(--green)}
+.fold{border-block-start:1px solid var(--line);padding:14px 0}
+.fold summary{cursor:pointer;font-size:16px;font-weight:620;list-style:none}
+.fold summary::-webkit-details-marker{display:none}.fold[open] summary{margin-bottom:12px}.fold[open] summary svg{transform:rotate(180deg)}.fold[open] summary small{display:none}
+.shipForm .fields{gap:12px;margin:9px 0 18px}
+.shipForm input,.shipForm select{padding:9px 11px;width:100%;font-size:14px}.shipForm .field select{padding-right:34px}
+.shipForm .field{font-size:13px;gap:5px}.shipForm .tokens{margin:0 0 16px}
+#customPlace:not([hidden]){display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin-top:10px}
+.historyLine{align-items:flex-start;flex-direction:column;gap:1px;background:#fff5e8;color:#794520;border-radius:10px;padding:12px 14px;margin-bottom:12px;font-size:14px}
+.historyLine small{color:#805634}
+.packLine{margin:12px 0;padding:13px;background:#f5f8f6;border:1px solid #e4ebe6;border-radius:12px}
+.lineA,.lineB{display:grid;gap:9px;align-items:end;grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr) minmax(0,1fr) 29px}
+.lineB{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:10px}
+.lineA .icon{margin-bottom:4px}.lineA .icon:disabled{opacity:.3}
+.packLine .field{overflow-wrap:anywhere}.shipForm input[type=number]::-webkit-inner-spin-button{appearance:none}
+.pkgSum{color:#005b3a;background:#edf7f0;padding:11px 14px;border-radius:10px;margin-top:12px}.pkgSum small{color:#345d46}
+#returnReason .field{margin-bottom:14px}
+#toast{min-width:0;text-align:center;z-index:9}
+#editForm select,#outForm select,.journey select,.tripTools select,.selector select{appearance:none;-webkit-appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23445b51' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");background-size:16px;background-repeat:no-repeat;background-position:right 9px center}
+@media(max-width:980px){
+ .srow{grid-template-columns:45px minmax(0,1fr) 95px 72px 110px 79px;padding-right:12px}
+ .individual .srow{grid-template-columns:45px minmax(0,1fr) 75px 96px 113px 106px}
+ .shead .sloc{padding-left:13px}.shead .scheck{gap:13px}
+ .stock .pageTitle{flex-wrap:wrap;gap:10px}.stock .titlebuttons{gap:8px}
+ .stock .pageName{gap:12px}.stock .pageTitle .borderbtn{font-size:13px;padding:0 11px;min-height:38px}
+}
+@media(max-width:760px){
+ .stock .pageTitle{align-items:center}.stock .wh{padding-inline:7px;font-size:13px;gap:6px}
+ .stock .pageName{gap:10px}.states{gap:18px;margin-bottom:13px}.states button{font-size:13px;gap:6px}
+ .searchLine{gap:8px}.searchLine .borderbtn,.searchLine .dates{padding-inline:10px;min-height:40px;font-size:13px}
+ .searchLine input{font-size:14px}.srow .rowOpen{font-size:14px}
+ .srow{grid-template-columns:44px minmax(0,1fr) 78px 67px 110px 74px;font-size:13px}
+ .individual .srow{grid-template-columns:44px minmax(0,1fr) 88px 101px 98px}.individual .sdate{display:none}
+ .srow small{font-size:12px}.stock .switch button{padding:7px 9px}.saction .link{font-size:12.5px}
+ .stock .titlebuttons .borderbtn{padding-inline:8px;font-size:13px}.stock .titlebuttons svg{width:15px}
+}
+@media(max-width:625px){
+ .states{gap:15px;overflow-x:auto;scrollbar-width:none}.states button{white-space:nowrap;gap:4px;font-size:13px}
+ .stock .pageName,.stock .titlebuttons{display:flex;width:100%;justify-content:space-between;align-items:center}
+ .stock .titlebuttons .borderbtn{flex:1;min-height:37px}.stock .pageTitle{gap:12px;margin-bottom:8px}
+ .searchLine{display:grid;grid-template-columns:1fr 1fr}.searchLine .search{grid-column:span 2}
+ .searchLine .dates,.searchLine .borderbtn{min-height:36px}
+ .srow,.individual .srow{grid-template-columns:39px minmax(0,1fr) auto;gap:3px 0;padding:10px 11px 10px 0;min-height:64px}
+ .srow .sdate,.shead .samount,.shead .sweight,.shead .saction{display:none}
+ .srow .smark{grid-row:span 2}.srow .sweight{grid-column:2;grid-row:2;text-align:left;color:#536a60;font-size:12px}.sweight small{display:inline}.sweight small:before{content:' · '}
+ .srow .samount{grid-column:3;grid-row:1;text-align:right}.groups .samount{font-size:14px}.groups .samount:after{content:' дост.';font-size:12px;color:#657b72}
+ .srow .saction{grid-column:3;grid-row:2}.shead .sloc{padding-left:10px;grid-column:span 3}.shead .scheck{gap:11px}
+ .individual .saction{max-width:90px}.srow .sloc{padding-right:4px}
+ .srow .rowOpen{font-size:14px}.stock .lineTools{gap:4px;flex-wrap:wrap}.stock .switch button{font-size:12px;padding-inline:7px}.miniSort{font-size:12px;gap:2px}.states button span{font-size:11px;padding:2px 4px}
+ .stockFooter .selectionText strong,.stockFooter .selname .link{font-size:14px}.stockFooter .selectionText{gap:0}.stockFooter .selectionText>span{font-size:12px}
+ .stockFooter .foot .primary{max-width:48%}
+ .df{flex-wrap:wrap;gap:10px}.df .primary{white-space:normal}
+ .lineA{grid-template-columns:1fr 1fr 26px}.lineA label:first-child{grid-column:span 3}
+ .shipForm .fields,.lineB{gap:9px}.shipForm input,.shipForm .field select{padding-left:7px}.shipForm .field{font-size:12px}
+ .packLine{padding:10px}.shipForm .field input[type=date]{min-width:0;max-width:100%}
+ .stock .searchLine .search input{font-size:13px}
+}
+@media(max-width:390px){.states{gap:9px}.states button{font-size:12px}.miniSort{font-size:11px}.stock .switch button{font-size:11px;padding:6px}.srow .sweight span{display:none}.sweight small:before{content:''}}
+.travel,.postAct,.tripTools,.partition{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.travel,.postAct{font-size:13px;color:#51655c;padding:12px 0}
+.travel{border-top:1px solid var(--line);margin-top:5px}
+.postAct{margin:-5px 0 12px}.preSheet{margin-top:10px}.preSheet .link,.travel .link{font-size:13px;white-space:normal;text-align:left}.preSheet .link{color:#466154}
+.tripTools{margin-bottom:18px}.tripTools .search{max-width:none;min-width:210px}
+.tripTools select{font-size:14px;min-height:42px}
+.showManifest{margin-top:10px}.partition{padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.partition input{width:75px}.partition span{flex:1}
+#matchResult{overflow-wrap:anywhere}.packageBtn{font-size:13px}
+#vehicleForm .models{margin-top:14px}.model small{font-size:12px}
+#tripRows .tripline{grid-template-columns:1fr 1.65fr 1.2fr 1.5fr 1.2fr 16px}
+#tripRows .tripline span{overflow-wrap:anywhere}
+#vehicleForm .fields{margin-bottom:10px}
+#vehicleForm .fold{margin-top:12px}
+#vehicleForm .fold summary{font-size:14px}
+#vehicleForm .model b{font-size:13px}
+#results .empty h2{font-size:18px}
+@media(max-width:900px){#tripRows .tripline{grid-template-columns:1fr 1.45fr 1fr}.travel{gap:7px}.tripTools select{flex:1}.tripTools .search{flex-basis:100%}}
+@media(max-width:570px){#tripRows .tripline{grid-template-columns:1fr 1fr}.packageBtn{font-size:11px;gap:2px}.item .amount{font-size:12px;white-space:normal}.packageBtn svg{display:none}.partition input{width:54px}.srow .samount .state{font-size:11px}.stock .titlebuttons .borderbtn{padding-inline:6px;gap:5px}.tripTools select{font-size:13px}.model small{font-size:11px}.modal .item{flex-wrap:wrap}}
+</style>
+</head><body>
+<header id="top"></header><main id="app"><div style="max-width:520px;margin:12vh auto;padding:24px"><h2>ПРО ЦС · Доставки</h2><p>Если реестр не появился, откройте прототип в актуальной версии браузера с поддержкой JavaScript. В окне предпросмотра документа кнопки могут быть недоступны.</p></div></main><aside id="research" class="wrap"></aside>
+<dialog id="pop" aria-labelledby="modal-heading"></dialog><div id="toast" role="status"></div>
+<div id="print"></div>
+<script>'use strict';
+
+function copyDemo(value) {
+ if (typeof structuredClone==='function') return structuredClone(value);
+ return JSON.parse(JSON.stringify(value));
+}
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], storeKey='portable-reis-demo-4';
+const icons={
+ sliders:'M3 7h3m4 0h11M3 17h11m4 0h3M10 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0m8 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0',sort:'M7 4v16m-4-4 4 4 4-4M13 5h8m-8 5h6m-6 5h4',
+ turn:'M9 5 4 10l5 5M5 10h10a5.5 5.5 0 0 1 0 11H9',
+ box:'M12 2 3 6.7v10.6l9 4.7 9-4.7V6.7L12 2Zm0 10 9-5.3M3 6.7l9 5.3v10M7.5 4.4l9 5.1v4.1',
+ truck:'M2 6h12v11H8m-4 0H2V6m12 4h4l4 4v3h-2m-4 0h-2 M8 17.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+ search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5',
+ clip:'M9 5H5v16h14V5h-4M9 3h6v4H9zM8.5 12h7m-7 4h5',arrow:'M4 12h16m-6-6 6 6-6 6',
+ back:'M20 12H4m6-6-6 6 6 6',right:'m9 6 6 6-6 6',down:'m6 9 6 6 6-6',up:'m6 15 6-6 6 6',x:'M6 6l12 12M6 18 18 6',
+ pin:'M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ house:'m3 9 9-6 9 6v12H3zm4 12V11h10v10M7 14.5h10M7 18h10',
+ warehouse:'M4 21V4h11v17m0-14 5 2v12M2 21h20M8 8h3m-3 4h3m-3 4h3',
+ edit:'M4 20l5-1L21 7l-4-4L5 15l-1 5Zm10-14 4 4',
+ plus:'M12 5v14M5 12h14',check:'m4 12 5 5L20 6',
+ file:'M14 3H5v18h14V8l-5-5v5h5M8 12h8m-8 4h6',
+ date:'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM8 3v4m8-4v4M3 10h18',
+ save:'M6 18a5 5 0 0 1 0-10 6 6 0 0 1 11.6 1A4.6 4.6 0 1 1 18 18M8 15l3 3 5-6',
+ alarm:'M12 3 1.8 21h20.4L12 3ZM12 10v4m0 3v.2',
+ info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 11v5m0-9v.3',
+ users:'M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0ZM4 20v-1a6 5 0 0 1 6-5h3a6 5 0 0 1 6 5v1',
+ clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l3 2'
+};
+const ic=(k,size=19)=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[k]}"/></svg>`;
+const h=s=>String(s??'').replace(/[<>"'&]/g,k=>({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','&':'&amp;'})[k]);
+const act=(id,txt,cls='plain',more='')=>`<button type="button" class="${cls}" data-a="${id}" ${more}>${txt}</button>`;
+const iconBtn=(a,k,title)=>act(a,ic(k,18),'icon',`aria-label="${h(title)}" title="${h(title)}"`);
+const num=v=>v.toLocaleString('ru-RU',{maximumFractionDigits:3}).replace(/^(\d)(\d{3})(?=,|$)/,'$1 $2');
+const decl=(n,a,b,c)=>n+' '+(n%100>=11&&n%100<=14?c:n%10===1?a:[2,3,4].includes(n%10)?b:c);
+const cnt=n=>decl(n,'доставка','доставки','доставок');
+const pack=n=>decl(n,'место','места','мест');
+function localDay(delta=0){const date=new Date();date.setDate(date.getDate()+delta);return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-')}
+function dayLabel(day,month='long'){return new Date(day+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month})}
+const stops=[
+ ['Московский склад','ул. Складская, 1','Москва'],
+ ['ул. Лесная, 18','ВСП 101 и 102','Москва'],
+ ['пр-т Мира, 40','ВСП 103','Москва'],
+ ['ул. Луговая, 6','ВСП 104','Москва'],
+ ['ул. Парковая, 12','ВСП 105','Москва'],
+ ['Склад Север','Северное ш., 7','Москва'],
+ ['Склад Юг','Южное ш., 15','Москва'],
+ ['ул. Центральная, 4','ВСП 201','Дмитров'],
+ ['ул. Советская, 15','ВСП 202','Клин'],
+ ['ул. Садовая, 31','ВСП 301','Подольск'],
+ ['ул. Городская, 7','ВСП 108','Москва']
+];
+const depot=i=>i===5||i===6;
+const vehicles=[{kg:1500,cap:12},{kg:3000,cap:18},{kg:5000,cap:36}];
+function generate(){
+ let rows=[],j=0;
+ for(let [dest,n,p,kg,l] of [[1,18,30,480,3100],[2,14,24,360,2400],[3,12,20,280,2100],[4,8,14,210,1400],[7,7,11,205,1080],[8,5,9,125,920],[9,8,12,200,1400],[10,9,14,250,1850]]){
+  for(let i=0;i<n;i++,j++){
+   const share=x=>Math.floor(x/n)+(i<x%n?1:0);
+   rows.push({id:'Д-'+(j<12?4101+j:4189+j),dest,via:dest===7||dest===8?5:dest===9?6:dest,who:dest===1?(i<10?'ВСП 101':'ВСП 102'):stops[dest][1],recipient:['','Получатель 01','Получатель 02','Получатель 03','Получатель 04','','','Получатель 05','Получатель 06','Получатель 07','Получатель 08'][dest],p:share(p),kg:j===80?null:share(kg),l:share(l),day:dest===10?2:1});
+   if(dest===1&&i>=10)rows[rows.length-1].recipient='Получатель 09';
+  }
+ }
+ for(let k=0;k<12;k++)rows.push({id:'Д-'+(5101+k),dest:k<7?7:8,via:k<7?7:8,origin:5,who:k<7?'ВСП 201':'ВСП 202',recipient:k<7?'Получатель 05':'Получатель 06',p:k<8?2:1,kg:k<6?28:27,l:k<8?167:166,day:1,source:'Р-1270',receipt:'ПР-381'});
+ return rows
+}
+function fresh(){return {rows:generate(),chosen:[],draft:null,origin:0,pick:[],trips:[],event:"normal",next:1285,day:localDay(1)}}
+let st,mem=true;
+try{st=JSON.parse(localStorage.getItem(storeKey))||fresh()}catch{st=fresh();mem=false}
+let page='deliveries',display='group',term='',day=0,selectedOnly=false,detail='',modal='',timer,editId='',working=null,lastFocus=null;
+const saved=()=>{try{localStorage.setItem(storeKey,JSON.stringify(st));mem=true}catch{mem=false}};
+const address=d=>stops[d.dest][2]+', '+stops[d.dest][0];
+const pool=()=>st.draft?.pool||st.rows;
+const available=()=>pool().filter(canSelect);
+const selected=()=>pool().filter(d=>st.chosen.includes(d.id)&&canSelect(d));
+function group(rows){
+ let out={};for(const d of rows)(out[d.via]||(out[d.via]=[])).push(d);return out
+}
+function totals(rows){
+ let p=0,kg=0,l=0,bad=[];
+ for(const d of rows){p+=d.p;kg+=d.kg||0;l+=d.l||0;if(!d.kg||!d.p||!d.l)bad.push(d.id)}
+ return {p,kg,l,bad,n:rows.length,boxes:rows.flatMap(r=>r.packages||[]),floor:rows.filter(r=>r.flags?.includes('Не штабелировать')).flatMap(r=>r.packages||[]).reduce((a,b)=>a+b.x*b.y*b.n,0)}
+}
+function retain(ids,add){
+ let all=new Set(st.chosen);for(const id of ids){if(add){if(canSelect(findRow(id)))all.add(id)}else all.delete(id)}st.chosen=[...all];
+ if(!st.chosen.length)selectedOnly=false;
+ if(st.draft)sync();
+ saved()
+}
+function sync(){
+ const d=st.draft;if(!d)return;
+ const ids=Object.keys(group(selected())).map(Number);
+ d.stops=[...d.stops.filter(i=>ids.includes(i)),...ids.filter(i=>!d.stops.includes(i))];
+ for(const r of selected())if(r.flags?.includes('Гидроборт'))d.lifts[r.via]=true;
+ d.ids=[...st.chosen];d.pick=[...st.pick];d.failure=false;d.stage=st.chosen.length?"distribute":"ride"
+}
+function fit(v,t){return !fitIssue(v,t)}
+function vehicle(d,t){return t.bad.length?-1:d.truck>=0&&fit(vehicles[d.truck],t)?d.truck:vehicles.findIndex(x=>fit(x,t))}
+function truckName(i){return i<0?'Уточните параметры':`Фургон ${num(vehicles[i].kg/1000)} т · ${vehicles[i].cap} м³`}
+function loadSummary(d){
+ const locs=resources(d),workers=locs.filter(i=>d.loaders[i]>0);
+ let parts=[];if(locs.some(i=>d.lifts[i]))parts.push('Гидроборт');
+ if(workers.length){
+   const counts=workers.map(i=>d.loaders[i]),k=counts[0];
+   if(workers.length===1)parts.push(decl(k,'грузчик','грузчика','грузчиков')+' на '+(workers[0]===d.origin||d.pick.includes(workers[0])?'погрузке':'выгрузке'));
+   else if(counts.every(x=>x===k))parts.push('По '+decl(k,'грузчику','грузчика','грузчиков')+' в '+workers.length+' точках');
+   else parts.push('Грузчики в '+workers.length+' точках · до '+Math.max(...counts)+' чел.')
+ }
+ return parts.join(' · ')||'Без дополнительных услуг'
+}
+function notice(msg){let t=$('#toast');clearTimeout(timer);t.textContent=msg;t.classList.add('visible');timer=setTimeout(()=>t.classList.remove('visible'),3600)}
+function view(name){if(name!=="ride")reverseId="";$('#toast').classList.remove('visible');page=name;window.scrollTo(0,0);draw()}
+function header(){
+ $('#top').innerHTML=`<div class="wrap top"><div class="logo"><i><b></b><b></b><b></b><b></b></i>ПРО ЦС</div><nav>${act('home',ic('box')+'Доставки',page==='deliveries'?'active':'')}${act('trips',ic('truck')+'Рейсы',page!=='deliveries'?'active':'')}</nav><div class="identity">${act('about',ic('info',16)+'Демо-сценарии','demo','title="Примеры и сброс данных"')}<span class="avatar" aria-label="Демонстрационный профиль">ЛМ</span></div></div>`
+}
+function draw(){
+ if(page==='deliveries'&&scope==='ready'&&!selectedOnly&&!day&&!term&&!chipSet().length&&!available().length)scope='all';
+ $('#toast').classList.remove('visible');
+ header();$('#app').innerHTML=page==='deliveries'?registry():page==='distribute'?distribute():page==='ride'?ride():page==='trips'?trips():receipt();
+ if(page==='deliveries')refresh();
+ paintNotes();document.title=($('#app h1')?.textContent||'Логистика')+' · ПРО ЦС'
+}
+
+function box(rows,name,more=''){
+ const ids=rows.map(d=>d.id),yes=ids.filter(i=>st.chosen.includes(i)).length;
+ return `<input type="checkbox" class="cb" aria-label="${h(name)}" data-ids="${ids.join(',')}" ${yes===rows.length?'checked':yes?'data-some':''} ${more}>`
+}
+function spot(i,rows){
+ const [title,sub,town]=stops[i];
+ const dests=unique(rows.map(d=>stops[d.dest][2]));
+ return [town!=='Москва'?town+', '+title:title,depot(i)?sub+' · '+dests.join(', '):h(unique(rows.map(d=>d.who)).join(', ').replace(/, ВСП /g,' и '))]
+}
+function matchesCode(d,v){
+ const digits=idDigits(v);
+ return (squash(v)===squash(d.doc)||squash(v)===squash(d.id)||/^\d+$/.test(v)&&[idDigits(d.doc),idDigits(d.id)].includes(digits)||/^(d|dl)\-?\d+$/i.test(v)&&idDigits(d.id)===digits)
+}
+function ingest(raw){
+ const codes=raw.toUpperCase().split(/[\s,;|]+/u).filter(Boolean);
+ let seen=new Set(),ok=[],miss=[],same=[];
+ for(let code of codes){
+  const found=pool().find(d=>matchesCode(d,code));
+  const id=found?.id||code;
+  if(seen.has(id)||st.chosen.includes(id))same.push([code,seen.has(id)?'Повтор в списке':'Уже выбрана']);
+  else if(found?.returned)miss.push([code,'Вернулась · Оформите повторную отправку']);
+  else if(found?.done)miss.push([code,'Уже вручена']);
+  else if(found?.trip||id==='Д-4298')miss.push([code,'В рейсе '+(found?.trip||'Р-1279')]);
+  else if(id==='Д-4299')miss.push([code,'Доставка отменена']);
+  else if(found&&(found.origin||0)!==st.origin)miss.push([code,'Груз на другом складе · '+stops[found.origin||0][0]]);
+  else if(!found)miss.push([code,'Номер не найден']);
+  else ok.push(found);
+  seen.add(id)
+ }
+ return {codes,ok,same,miss}
+}
+function showImport(raw=''){
+ modal='paste';
+ popup('Вставить номера',`<p>Вставьте номера доставок или документов. Разделяйте их пробелами, запятыми или переносами строк.</p>
+ <textarea id="pasteBox" rows="5" spellcheck="false" autofocus placeholder="Д-4101&#10;Д-4102&#10;Д-4103" aria-label="Список номеров">${h(raw)}</textarea>
+ <div class="example">${act('example',st.origin?'Вставить пример':'Вставить пример списка','link')}</div><div id="balance" aria-live="polite"></div>`,act('applyPaste','Выбрать','primary','disabled id="addPaste"'));preview()
+}
+function preview(){
+ const {codes,ok,same,miss}=ingest($('#pasteBox').value),bad=[...miss,...same],t=totals(ok);
+ $('#balance').innerHTML=!codes.length?'':`<div class="counts">Из ${codes.length} строк добавится ${ok.length}. В подборе будет ${cnt(ok.length+st.chosen.length)}.</div>${t.bad.length?'<div class="amber">Понадобится вес для '+t.bad.join(', ')+'</div>':''}${bad.length?`<div class="skip"><strong>Не добавятся · ${bad.length}</strong>${bad.map(([v,w])=>`<div><span>${h(v)}</span><span>${h(w)}</span></div>`).join('')}</div>`:''}`;
+ $('#addPaste').textContent=ok.length?'Добавить '+ok.length:'Добавить';$('#addPaste').disabled=!ok.length
+}
+function applyPaste(){
+ const {ok}=ingest($('#pasteBox').value);if(!ok.length)return;
+ retain(ok.map(d=>d.id),true);resetFilters();selectedOnly=true;dismiss();draw();window.scrollTo(0,0)
+}
+function inspect(i,fromRoute=false){
+ modal=fromRoute?'members':'inspect';
+ let rows=(fromRoute?selected():shown()).filter(canSelect).filter(d=>(fromRoute?d.via:d.dest)===i);
+ if(!rows.length)return;
+ working={i,fromRoute,rows,ids:rows.filter(d=>st.chosen.includes(d.id)).map(d=>d.id)};
+ const opt=rows.map(d=>`<label class="item"><input type="checkbox" class="cb" data-choose="${d.id}" ${working.ids.includes(d.id)?'checked':''}>
+ <span><b>${d.id} · ${h(d.who)}</b><small>${h(d.recipient)} · ${address(d)}</small></span><span class="amount">${pack(d.p)}<small>${d.kg?d.kg+' кг':'Нужен вес'} · ${num(d.l/1000)} м³</small></span>${act('edit:'+d.id,ic('edit',14)+'Габариты','link packageBtn','aria-label="Карточка и габариты '+d.id+'"')}</label>`).join('');
+ popup(stops[i][0],`<div class="spread">${cnt(rows.length)}${act('chooseAll','Выбрать все','link','id="chooseAll"')}</div>${opt}`,act('saveMembers','Применить','primary','id="saveMembers"'));memberStats()
+}
+function memberStats(){
+ working.ids=$$('[data-choose]:checked').map(el=>el.dataset.choose);let n=working.ids.length;
+ $('#chooseAll').textContent=working.rows.length===n?'Снять выбор':'Выбрать все';
+ $('#saveMembers').textContent=n?'Выбрать '+n:'Убрать из рейса';
+ if(!working.fromRoute&&!n)$('#saveMembers').textContent='Снять выбор'
+}
+function saveMembers(){
+ let {rows,ids,fromRoute}=working;let keep=st.chosen.filter(id=>!rows.some(d=>d.id===id));
+ st.chosen=[...keep,...ids];if(!st.chosen.length&&!st.pick.length){selectedOnly=false;page='deliveries'}
+ sync();saved();dismiss();draw()
+}
+const field=(label,key,value,attr='')=>`<label class="field"><span>${label}</span><input name="${key}" value="${h(value)}" ${attr} required></label>`;
+
+function datePick(d){
+ let dates=Array.from({length:14},(_,i)=>localDay(i+1));
+ if(!dates.includes(d.when))dates.unshift(d.when);
+ if(d.parent){const src=getParent(d);if(src){dates=dates.filter(x=>x>=src.when);if(!dates.includes(src.when))dates.unshift(src.when);if(!dates.includes(d.when))dates.unshift(d.when)}}
+ return `<label class="picker">${ic('date',17)}<span>${d.when===localDay(1)?'Завтра, ':''}${dayLabel(d.when)}</span>${ic('down',15)}
+ <select id="rideDay" aria-label="Дата подачи">${dates.map(v=>`<option value="${v}" ${d.when===v?'selected':''}>${dayLabel(v)}</option>`).join('')}</select></label>`
+}
+function settings(d,t,v,can=true){
+ return `<section class="panel specs">
+ <div class="timeblock"><div class="sect"><h2>Подача машины</h2><span class="muted">МСК</span></div>
+ ${can?`<div class="picktime">${datePick(d)}<label class="timeInput">${ic('clock',18)}<input id="rideTime" aria-label="Время подачи МСК" maxlength="5" inputmode="numeric" placeholder="чч:мм" value="${h(d.time)}"></label></div>`:`<div class="lineTitle">${dayLabel(d.when)} в ${d.time}</div>`}
+ </div>
+ <div class="statblock"><div class="sect"><h2>${d.parent?"Обратный груз":!d.ids.length?"К забору":d.pick.length?"Груз при выезде":"Груз"}</h2>${can&&d.ids.length?act('weights',cnt(t.n)+' '+ic('right',15),'link'):''}</div>
+ <div class="metrics"><b>${t.bad.length?'—':num(t.kg)+' кг'}</b><b>${num(t.l/1000)} м³</b><b>${pack(t.p)}</b></div>${extraCargo(d,t)}${!can&&d.ids.length?act('manifest','Сверить состав · '+cnt(t.n)+ic('right',15),'link showManifest'):''}
+ ${unique((can?tripRows():d.rows).flatMap(r=>r.flags)).length?'<div class="backinfo">'+unique((can?tripRows():d.rows).flatMap(r=>r.flags)).map(h).join(' · ')+'</div>':''}</div>
+ <div class="auto">
+ <div class="sect"><h2>Транспорт</h2>${can?act('transport','Изменить','link'):''}</div>
+ <div class="van"><div class="vanIcon">${ic('truck',26)}</div><div><div class="strong">${truckName(v)}</div><div class="sub">${loadSummary(d)}</div>${fitsNote(d,can?tripRows():d.rows)}${d.budget?'<small>Лимит · '+num(+d.budget)+' ₽</small>':''}${d.method&&d.method!=='Автомобиль'?'<small class="amber">'+h(d.method)+' · Нужно согласование</small>':''}${d.due?'<span class="sub">Доставить до '+dayLabel(d.due)+'</span>':''}</div></div>
+ ${d.notes?'<p class="note">'+h(d.notes)+'</p>':''}</div>
+ <div class="client"><div class="sect"><h2>Заказчик</h2>${can?act('client','Изменить','link'):''}</div><div class="clientline">${h(d.company)} · ${h(d.cost)}</div>${can?'':`<div class="sub">${h(d.name)} · ${h(d.phone)}</div>`}</div>
+ </section>`
+}
+function weights(){
+ modal='weights';popup('Груз по доставкам',`<p>Вес и объём рассчитаны по данным упаковки. Измените замеры, если они отличаются.</p>
+ <div class="search inner">${ic('search',18)}<input type="search" id="weightSearch" aria-label="Найти доставку" placeholder="Номер, адрес или ВСП"></div><div id="weightRows"></div>`,'','Закрыть');weightRows()
+}
+function weightRows(){
+ const q=$('#weightSearch').value.toLowerCase();
+ $('#weightRows').innerHTML=selected().filter(d=>[d.id,d.doc,d.who,address(d)].join(' ').toLowerCase().includes(q)).map(d=>`<button class="item flat" data-a="edit:${d.id}"><span><b>${d.id} · ${h(d.who)}</b><small>${address(d)} · ${h(d.contents)}<br>${d.packages.map(dimSummary).join(' / ')}</small></span><span class="amount">${d.kg?num(d.kg)+' кг':'Нет веса'} · ${num(d.l/1000)} м³<small>${pack(d.p)}</small></span>${ic('right',15)}</button>`).join('')||'<p>Ничего не найдено</p>'
+}
+function transport(){
+ const d=draftNow(),rows=tripRows(),t=peak(d,rows),v=vehicle(d,t),best=vehicles.findIndex(x=>fit(x,t));
+ modal='transport';
+ popup('Машина и условия',`<form id="vehicleForm"><p>Для ${num(t.kg)} кг и ${num(t.l/1000)} м³. Габариты сравниваются с кузовом. Фактическую укладку проверьте отдельно.</p>
+ <label class="field">Договор · демо<select id="deal" name="deal">${agreements.map((a,i)=>option(i,a,d.deal||0)).join('')}</select></label>
+ <div class="models" id="modelList">${modelList(d,t,v)}</div><p id="dealWarning" class="amber">${best<0?'Уточните габариты или разделите рейс.':''}</p>
+ <details class="fold"><summary>Перевозчик и подразделение ${ic('down',16)}</summary>
+ <div class="fields"><label class="field">Перевозчик<select name="carrier">${['По договору','Свой транспорт','Партнёр'].map(n=>option(n,n,d.carrier)).join('')}</select></label>
+ <label class="field">Транспортный отдел<select name="office">${['Москва','Север','Юг'].map(n=>option(n,n,d.office||(d.origin?'Север':'Москва'))).join('')}</select></label>
+ <label class="field">Способ перевозки<select name="method">${['Автомобиль','Зимник','Комбинированная','Авиа'].map(n=>option(n,n,d.method)).join('')}</select></label>
+ <label class="field">Лимит, ₽ · если известен<input type="number" min="0" step="0.01" name="budget" value="${h(d.budget||'')}" placeholder="Не указан"></label></div><small>Демо. Для особых маршрутов параметры автомобиля относятся к наземной части. Условия согласуются с транспортным отделом.</small></details>
+ <label class="field">Плановый срок доставки<input type="date" name="due" required value="${d.due||d.when}" min="${d.when}"></label>
+ <h3>Погрузка и выгрузка</h3>
+ <div class="config muted"><span>Точка</span><span>Грузчики</span><span>Гидроборт</span></div>
+ ${resources(d).map(i=>`<div class="config"><span>${resourceName(d,i)}</span><input type="number" min="0" max="30" required name="w${i}" aria-label="Грузчики · ${resourceName(d,i)}" value="${d.loaders[i]||0}"><input type="checkbox" class="cb" name="l${i}" aria-label="Гидроборт · ${resourceName(d,i)}" ${d.lifts[i]?'checked':''}></div>`).join('')}
+ <label class="field notes"><span>Комментарий перевозчику</span><textarea rows="2" name="notes" placeholder="Если есть особые условия" maxlength="400">${h(d.notes)}</textarea></label></form>`,act('applyTransport','Применить','primary','id="vehicleApply"'))
+}
+function client(){
+ const d=draftNow();modal='client';
+ popup('Заказчик',`<p>${d.parent?'Данные из рейса '+d.parent+'.':'Данные из профиля склада.'} Изменения действуют только для этого рейса.</p><form id="clientForm" class="fields clientFields">
+ ${field('Подразделение','company',d.company,'maxlength="55"')}
+ ${field('Центр затрат','cost',d.cost,'maxlength="28"')}
+ ${field('Ответственный','name',d.name,'maxlength="60"')}
+ ${field('Телефон','phone',d.phone,'type="tel" minlength="6" maxlength="28"')}</form>`,act('applyClient','Сохранить','primary'))
+}
+
+const byDest=rows=>{let b={};for(const d of rows)(b[d.dest]||(b[d.dest]=[])).push(d);return b};
+const jobs={
+ 11:{id:'В-701',p:5,kg:300,l:2500,title:'Офисная мебель'},
+ 12:{id:'В-702',p:8,kg:450,l:3120,title:'Оборудование'},
+ 13:{id:'В-703',p:3,kg:180,l:1450,title:'Оргтехника'}
+};
+stops.push(['ул. Полевая, 9','ВСП 110','Москва'],['ул. Озёрная, 2','ВСП 111','Москва'],['ул. Садовая, 5','ВСП 112','Химки']);
+const inbound=d=>totals(d.pick.map(k=>jobFor(d,k)));
+const at=i=>stops[i][2]+', '+stops[i][depot(i)||i===0?1:0];
+const hub=d=>stops[d.origin][0];
+const backKey=99;
+function resources(d){return [...(d.ids.length?[d.origin,...d.stops]:[]),...d.pick.slice(joined(d)?1:0),...(d.pick.length?[99]:[])]}
+function resourceName(d,k){return k===99?'Приёмка · '+hub(d):isBack(k)?'Забор · '+stops[physical(k)][0]:stops[k][0]}
+function peak(d,rows){
+ const t=totals(rows),other=inbound(d);return {...t,capLimit:caps[d.deal||0],kg:Math.max(t.kg,other.kg),l:Math.max(t.l,other.l)}
+}
+function extraCargo(d,t){
+ const b=inbound(d);
+ return d.pick.length&&d.ids.length?`<div class="backinfo">Обратно · ${num(b.kg)} кг · ${num(b.l/1000)} м³ · ${pack(b.p)}</div>`:''
+}
+function originPicker(){
+ return `<label class="picker wh">${ic('house',17)}${hub(st)}${ic('down',15)}<select id="warehouse" aria-label="Склад, где находится груз">${[0,5].map(k=>`<option value="${k}" ${st.origin===k?'selected':''}>${stops[k][0]}${k?' · после перевалки':''}</option>`).join('')}</select></label>`
+}
+function originNote(){
+ let text=st.origin?`<div class="inlineInfo">${ic('check',18)}<div>Груз принят на складе Север · ПР-381. Прибыл из Москвы рейсом Р-1270. <b>${at(5)}</b></div></div>`:'';
+ if(st.draft?.revision)text+=revisionBar(st.draft);
+ return text
+}
+function switchOrigin(v){
+ if(v===st.origin)return;
+ if(st.draft||st.pick.length||st.chosen.length){
+  $('#warehouse').value=st.origin;
+  modal='switch';popup('Перейти на другой склад?',`<p>Для каждого склада хранится свой подбор и черновик. Ваши изменения сохранятся. Откроется ${stops[v][0]}.</p>`,act('goWarehouse:'+v,'Перейти','primary'));return
+ }
+ goWarehouse(v)
+}
+function goWarehouse(v){
+ if(st.parking==null)st.parking={};
+ st.parking[st.origin]={chosen:st.chosen,pick:st.pick,draft:st.draft};
+ Object.assign(st,st.parking[v]||{chosen:[],pick:[],draft:null});delete st.parking[v];st.origin=v;
+ resetFilters();saved();view('deliveries')
+}
+function pickup(){
+ modal='pickup';let reserved=st.trips.filter(t=>t.id!==st.draft?.id).flatMap(t=>t.pick.concat(t.proposal?.pick||[]));
+ let parked=Object.values(st.parking||{}).flatMap(b=>b.pick);
+ let offered=Object.keys(jobs).map(Number).filter(x=>!reserved.includes(x)&&!parked.includes(x));
+ popup(st.chosen.length?'Забор по другому адресу':'Забрать груз и отвезти на склад',
+ `<p>${st.chosen.length?'После последней доставки водитель заберёт груз и вернётся на склад.':'Машина приедет сразу на первый адрес забора.'}</p>
+ ${offered.length?offered.map(k=>`<label class="item"><input type="checkbox" class="cb" data-job="${k}" ${st.pick.includes(k)?'checked':''}><span><b>${at(k)}</b><small>${jobs[k].id} · ${jobs[k].title}</small></span><span class="amount">${jobs[k].kg} кг<small>${pack(jobs[k].p)}</small></span></label>`).join(''):'<p>Все доступные заборы уже в рейсах или черновиках.</p>'}
+ <div class="pickupTotal" id="pickupTotal"></div>`,
+ act('applyJobs','Применить','primary','id="applyJobs"'));pickupUpdate()
+}
+function jobSelection(){return $$('[data-job]:checked').map(el=>+el.dataset.job)}
+function pickupUpdate(){
+ const pick=jobSelection(),t=inbound({pick});
+ $('#pickupTotal').innerHTML=`<b>Куда привезти · ${hub(st)}</b><p>${at(st.origin)}</p>${pick.length?`<b>${decl(pick.length,'адрес','адреса','адресов')} · ${t.kg} кг · ${num(t.l/1000)} м³</b>`:''}`;
+ $('#applyJobs').disabled=!pick.length&&!st.pick.some(k=>!isBack(k));$('#applyJobs').textContent=pick.length?(st.chosen.length?'Добавить к рейсу':'Перейти к рейсу'):'Убрать забор'
+}
+function applyJobs(){
+ const jobsNow=jobSelection();st.pick=[...st.pick.filter(k=>isBack(k)||jobsNow.includes(k)),...jobsNow.filter(k=>!st.pick.includes(k))];sync();saved();dismiss();
+ if(!st.chosen.length&&st.pick.length){build();return}
+ if(!st.chosen.length&&!st.pick.length){view('deliveries');return}
+ draw()
+}
+function build(){
+ if(!st.chosen.length&&!st.pick.length)return;
+ if(!st.draft)st.draft={id:'Р-'+st.next++,ids:[],origin:st.origin,stops:[],when:localDay(Math.max(1,...selected().map(d=>d.day))),time:'08:30',truck:-1,loaders:st.origin?{}:{0:2,1:2},lifts:st.origin?{}:{0:true,1:true},notes:'',company:hub(st),cost:st.origin?'СЕВ-012':'МСК-041',name:'Логист 01',phone:'+7 (000) 000-00-01'};
+ sync();const readyOn=localDay(Math.max(1,...selected().map(r=>r.day)));if(st.draft.when<readyOn)st.draft.when=readyOn;stage(st.chosen.length?'distribute':'ride')
+}
+function stage(s){if(!st.draft)return;st.draft.stage=s;saved();view(s)}
+function revisionBar(d){
+ return `<div class="inlineInfo">${ic('edit')}<div>Изменения к ${d.original} · До согласования действует версия ${d.revision}.</div>${act('discard','Отменить правку','link')}</div>`
+}
+function backTitle(txt,action){
+ return `<div class="pageTitle"><div class="spread smallgap">${iconBtn(action,'back','Назад')}<h1>${txt}</h1></div><span class="saved">${mem?ic('save',18)+'Черновик сохранён':'Черновик в этой вкладке'}</span></div>`
+}
+function prefill(v){for(const r of selected())r.via=v==='sample'&&!st.origin?([7,8].includes(r.dest)?5:r.dest===9?6:r.dest):r.dest;sync();saved();draw()}
+function assign(k,v){for(const r of selected())if(r.dest===k)r.via=v;sync();saved();draw()}
+function distribute(){
+ const d=st.draft,rows=selected(),all=byDest(rows),t=totals(rows);
+ const regular=rows.filter(r=>r.dest===r.via).length;
+ const summary=[['Напрямую',regular],...([5,6].map(k=>[stops[k][0],rows.filter(r=>r.via===k).length]))].filter(([,n])=>n);
+ let choices=Object.entries(all).map(([z,arr])=>{
+  const k=+z,[title,body]=spot(k,arr),vias=new Set(arr.map(r=>r.via));
+  return `<div class="distRow">
+  <div><b>${title}</b><span class="sub">${body}</span></div><div class="qty">${cnt(arr.length)}</div>
+  <div class="way"><select aria-label="Выгрузка · ${title}" data-dest="${k}" class="${vias.size>1||!vias.has(k)?'via':''}">${vias.size>1?'<option disabled selected>Разные точки</option>':''}${[k,5,6].filter(i=>i!==d.origin).map(i=>`<option value="${i}" ${vias.size===1&&vias.has(i)?'selected':''}>${i===k?'Напрямую':'Через '+stops[physical(i)][0].toLowerCase().replace('север','Север').replace('юг','Юг')}</option>`).join('')}</select></div></div>`
+ }).join('');
+ const tip=st.origin?'Груз принят на складе Север. Проверьте адреса и способ доставки.':d.revision?'Показан текущий вариант. Измените только нужные адреса.':'Проверьте для каждого адреса, куда поедет машина. Распределение в демо можно изменить.';
+ return `<section class="wrap"><div class="process">${backTitle('Распределение доставок','home')}${d.revision?revisionBar(d):''}
+ <div class="layout distlayout"><section class="panel"><div class="distHeading"><div class="sect"><h2>Куда везём груз</h2>${Object.keys(all).length>1?act("bulk","Изменить несколько","link"):""}</div><p>${tip}</p></div>
+ ${choices}</section>
+ <div class="sideStack"><section class="panel sidePanel"><div class="sourceLabel">${ic('house',18)}Откуда забрать</div><h2>${hub(d)}</h2><p>${at(d.origin)}</p>${d.origin?'<div class="green proof">Принято по ПР-381 · Из рейса Р-1270</div>':''}
+ <div class="distCount"><h2>${cnt(t.n)}</h2>${summary.map(([tag,n])=>`<div><span>${tag}</span><b>${n}</b></div>`).join('')}</div>
+ ${!st.origin?act(regular===t.n?'sample':'direct',regular===t.n?'Распределить по складам':'Все напрямую','link'):''}</section>
+ ${act('pickup',ic('back',17)+(st.pick.some(k=>!isBack(k))?'Изменить забор':'Забрать груз по другому адресу'),'borderbtn')}</div>
+ </div></div></section>
+ <footer><div class="wrap foot"><div class="selectionText"><strong>${cnt(t.n)}</strong><span>${decl(d.stops.length,'точка','точки','точек')} выгрузки${d.pick.length?' · Заборов '+d.pick.length:''}</span></div>${act('plan','Собрать маршрут'+ic('arrow'),'primary')}</div></footer>`
+}
+function stopList(d,rows){
+ const by=group(rows);
+ const together=joined(d);
+ const picks=d.pick.map(k=>{
+  const j=jobFor(d,k);
+  return {i:k,name:backAt(k),sub:'Забор · '+h(j.title),amount:num(j.kg)+' кг',plan:j.p,kind:'Забор',back:j}
+ });
+ if(picks.length)picks.push({i:99,name:hub(d),sub:'Приёмка · '+at(d.origin),amount:num(inbound(d).kg)+' кг',plan:inbound(d).p,kind:'Приёмка'});
+ if(!rows.length)return picks;
+ let out=d.stops.map(i=>{let [name,sub]=spot(i,by[i]);return {i,name,sub,amount:cnt(by[i].length),plan:totals(by[i]).p,kind:depot(i)?'Перевалка':'Выгрузка',out:true}});
+ if(together){
+   const last=out[out.length-1],j=picks.shift().back;
+   last.back=j;last.kind+=' и забор';last.plan='Выгрузить '+last.plan+'<br>Забрать '+j.p;
+   last.sub+='<span class="sub backNote">Забор · '+h(j.title)+' · '+num(j.kg)+' кг</span>'
+ }
+ return [{i:d.origin,name:hub(d),sub:'Погрузка · '+stops[d.origin][1],amount:'',plan:totals(rows).p,kind:'Погрузка'},...out,...picks]
+}
+function routePanel(d,rows,can=true){
+ return `<section class="panel route"><div class="sect routeTitle"><h2>Маршрут</h2>${can&&d.pick.length+d.stops.length>1?act('order',ic('edit',15)+'Порядок точек','link'):''}</div>
+ <div class="track">${stopList(d,rows).map(({i,name,sub,amount,out},j)=>`<div class="stop ${!j?'start':''}"><span class="number">${!j?ic(d.ids.length?'house':'pin',16):j}</span><div class="cellTitle"><div class="strong">${name}${out&&depot(i)?'<span class="hub">Перевалка</span>':''}</div><div class="sub">${sub}${!can?[(d.loaders[i]?decl(d.loaders[i],'грузчик','грузчика','грузчиков'):''),d.lifts[i]?'Гидроборт':''].filter(Boolean).map(s=>' · '+s).join(''):''}</div></div>${can&&out?act('members:'+i,amount+ic('right',15),'members'):`<span class="members">${amount}</span>`}</div>`).join('')}</div>
+ ${routeCalc(d,can)}
+ ${routeTools(d,can)}
+ ${can?'<div class="preSheet">'+act('sheet',ic('file',16)+'Предварительный маршрутный лист','link')+'</div>':''}
+ ${can&&!d.parent&&(d.stops.length||sameReturn(d)||childOf(d))?`<div class="returnDraft">${returnAction(d)}</div>`:''}</section>`
+}
+function order(){
+ const d=draftNow();modal='order';working={order:[...d.stops],pick:[...d.pick]};
+ popup('Порядок точек',`<p>${d.parent?'Расставьте адреса забора в порядке посещения. Склад останется последней точкой.':'Сначала выгрузки, затем заборы на обратном пути.'}</p><div id="adjust"></div>${d.ids.length?act('dispatch','Изменить распределение по складам','link'):''}`,act('applyOrder','Сохранить','primary'));fillOrder()
+}
+function fillOrder(){
+ $('#adjust').innerHTML=['order','pick'].map(type=>{const a=working[type];if(!a.length)return '';
+ return `<h3>${type==='order'?'Выгрузки':'Заборы'}</h3>`+a.map((i,j)=>`<div class="reorder"><span>${j+1}. ${isBack(i)?backAt(i):depot(i)?stops[i][0]:at(i)}</span>${j?iconBtn('up:'+type+j,'up','Поднять '+stops[physical(i)][0]):''}${j+1<a.length?iconBtn('down:'+type+j,'down','Опустить '+stops[physical(i)][0]):''}</div>`).join('')}).join('')+'<br>'
+}
+function move(id,add){
+ let a=working[id.startsWith('order')?'order':'pick'],idx=+id.replace(/\D/g,''),to=idx+add;[a[idx],a[to]]=[a[to],a[idx]];fillOrder()
+}
+function ride(){
+ const d=draftNow(),rows=tripRows(),t=rows.length?totals(rows):inbound(d),v=vehicle(d,peak(d,rows));
+ return `<section class="wrap newpage">${backTitle(d.parent?'Обратный рейс '+d.id:d.revision?'Изменение рейса '+d.id:'Рейс '+d.id,d.parent?'original':rows.length?'dispatch':'home')}${d.revision?revisionBar(d):''}
+ ${d.nextIds?.filter(id=>!d.ids.includes(id)).length?'<div class="inlineInfo">Для следующего рейса отложено '+cnt(d.nextIds.filter(id=>!d.ids.includes(id)).length)+'. После запроса они появятся в подборе.</div>':''}
+ ${relation(d,true)}${d.failure?tariffError(d):''}
+ <div class="layout">${routePanel(d,rows)}${settings(d,t,v)}</div>
+ </section><footer id="bottom">${bottom()}</footer>`
+}
+function warning(d,rows,t,v){
+ const issue=backWarning(d);if(issue)return issue;
+ if(!rows.length&&!d.pick.length)return ['home','Не выбран груз.','К доставкам'];
+ if(t.bad.length)return ['bad','Укажите вес для '+t.bad[0]+'.','Указать вес'];
+ if(v<0&&rows.length&&t.boxes?.some(b=>!vehicles.some(m=>fit(m,{boxes:[b],kg:b.kg,l:1000*unitVolume(b)}))))return ['weights','Одно место не входит в кузов. Проверьте вес и размеры.','К габаритам'];
+ if(v<0&&d.deal&&vehicles.some(m=>fit(m,{...t,capLimit:5000})))return ['transport','Доступные по договору машины малы. Измените договор или разделите рейс.','К транспорту'];
+ if(v<0||!vehicles.some(m=>fit(m,t)))return (d.parent||sameReturn(d)&&!vehicles.some(m=>fit(m,inbound(d))))?['returnPlan','Обратный груз не помещается в доступные машины.','Изменить груз']:['add','Весь груз не помещается ни в одну машину.','Изменить состав'];
+ if(!fit(vehicles[v],t))return ['transport','Выбранная машина мала для этого груза.','Выбрать другую'];
+ if(d.due&&d.due<d.when)return ['transport','Срок доставки раньше даты подачи. Уточните срок.','Уточнить срок'];
+ if(d.when<localDay(Math.max(1,...rows.map(x=>x.day))))return ['later','К этой дате часть груза ещё не готова.','Ближайшая дата'];
+ if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(d.time))return ['focusTime','Задайте время от 00:00 до 23:59.','Ввести время'];
+ return null
+}
+function quantity(d){return [d.ids.length?cnt(d.ids.length):'',d.pick.length?decl(d.pick.length,'забор','забора','заборов'):''].filter(Boolean).join(' · ')||'Нет груза'}
+function bottom(){
+ const d=draftNow(),rows=tripRows(),t=peak(d,rows),err=warning(d,rows,t,vehicle(d,t));
+ return `<div class="wrap foot">${err?`<div class="warn">${ic('alarm')}${h(err[1])}</div>${act(err[0],err[2],'primary')}`:`<div class="selectionText"><strong>${quantity(d)}</strong><span>${st.event==='tariff'?'Демо · Тариф не найден':st.event==='unknown'?'Демо · Задержка ответа':d.revision?'Нужно согласование':d.parent?'Возврат · '+hub(d):d.office?'Отдел · '+h(d.office):d.origin?'Транспортный отдел · Север':'Транспортный отдел · Москва'}</span></div>${d.failure?act('tariff','Проверить тариф','primary'):act('send',(d.revision?'Предложить изменения':'Запросить машину')+ic('arrow'),'primary')}`}</div>`
+}
+
+function bulkPick(){
+ modal='bulk';let groups=byDest(selected());
+ popup('Изменить несколько адресов',`<label class="field"><span>Как везти выбранные доставки</span><select id="sharedVia"><option value="0">Напрямую</option>${[5,6].filter(i=>i!==st.origin).map(i=>`<option value="${i}">Через склад ${i===5?'Север':'Юг'}</option>`).join('')}</select></label>
+ <div class="spread bulkHeader"><h3>Адреса получателей</h3>${act('bulkAll','Выбрать все','link','id="bulkAll"')}</div>
+ ${Object.entries(groups).map(([k,a])=>`<label class="item"><input type="checkbox" class="cb" data-bulk="${k}"><b>${at(+k)}</b><span class="amount">${a.length}</span></label>`).join('')}`,act('applyBulk','Применить','primary','id="applyBulk" disabled'));
+ pop.onchange=()=>{if(modal==='bulk')bulkStats()}
+}
+function bulkStats(){
+ const chosen=$$('[data-bulk]:checked').map(el=>+el.dataset.bulk),n=selected().filter(r=>chosen.includes(r.dest)).length;
+ $('#applyBulk').disabled=!n;$('#applyBulk').textContent=n?'Применить · '+cnt(n):'Применить';
+ $('#bulkAll').textContent=chosen.length===$$('[data-bulk]').length?'Снять выбор':'Выбрать все'
+}
+function applyBulk(){
+ const chosen=$$('[data-bulk]:checked').map(el=>+el.dataset.bulk),v=+$('#sharedVia').value;
+ for(const d of selected())if(chosen.includes(d.dest))d.via=v||d.dest;
+ sync();saved();dismiss();draw()
+}
+
+// A return has its own load. Keys above 100 distinguish pickup from delivery at the same address.
+let reverseId='';
+const relatedDrafts=()=>Object.values(st.backDrafts||{});
+const draftNow=()=>page==='ride'&&reverseId?st.backDrafts?.[reverseId]:st.draft;
+const tripRows=()=>draftNow()?.parent?[]:selected();
+const isBack=k=>k>100;
+const physical=k=>isBack(k)?k-100:k;
+const backAt=k=>depot(physical(k))?stops[physical(k)][0]+' · '+at(physical(k)):at(physical(k));
+const jobFor=(d,k)=>isBack(k)?(d.cargo||st.draft?.cargo)?.[k]:jobs[k];
+const joined=d=>d.stops.length&&d.pick.length&&isBack(d.pick[0])&&physical(d.pick[0])===d.stops[d.stops.length-1];
+const sameReturn=d=>!d.parent&&d.pick.some(isBack);
+const childOf=d=>[...relatedDrafts(),...st.trips].find(r=>r.parent===d.id);
+const mainDrafts=()=>[st.draft,...Object.values(st.parking||{}).map(x=>x.draft)].filter(Boolean);
+const getParent=d=>st.trips.find(r=>r.id===d.parent)||mainDrafts().find(r=>r.id===d.parent);
+const routeChanged=(d,src)=>!src||src.origin!==d.origin||d.pick.some(k=>isBack(k)&&!src.stops.includes(physical(k)));
+function jumpTo(t){
+ reverseId='';
+ if(!t){view('trips');return}
+ if(t.request){detail=t.id;view('receipt');return}
+ if(t.parent){reverseId=t.id;view('ride');return}
+ if(st.origin!==t.origin)goWarehouse(t.origin);
+ view(st.chosen.length||st.pick.length?t.stage||'ride':'deliveries')
+}
+function returnAction(d,card=false){
+ if(d.parent||!d.stops.length&&!sameReturn(d)&&!childOf(d))return '';
+ const child=childOf(d),same=sameReturn(d);
+ if(same&&card)return '<span class="returnLabel">'+ic('turn',17)+'Возврат в этой заявке</span>';
+ const label=child?(child.revision?'Правка обратного рейса ':child.request?'Обратный рейс ':'Черновик обратного рейса ')+child.id:same?'Изменить возврат':'Создать обратный рейс';
+ return act(child?'openChild':'returnPlan',ic('turn',17)+label,card?'borderbtn returnBtn':'link')
+}
+function relation(d,editing=false){
+ if(!d.parent)return '';
+ const src=getParent(d);
+ return `<div class="relation"><div>${act('original',ic('turn',17)+'К рейсу '+d.parent,'link')}<span>${src?.request?'':'Исходный рейс в черновике · '}Отдельная заявка</span></div>${editing&&!d.revision?act('discardBack','Удалить черновик','link subtle'):''}</div>`
+}
+function routeTools(d,can){
+ if(!can)return '';
+ if(d.parent)return `<div class="routeActions">${act('returnPlan',ic('edit',15)+'Адреса и груз','link')}</div>`;
+ return `<div class="routeActions">${act('add',ic('plus',15)+'Изменить состав','link')}${act('pickup',d.pick.some(k=>!isBack(k))?'Изменить забор':d.ids.length?'Забор по другому адресу':'Добавить забор','link')}</div>`
+}
+function availableStops(d){
+ const src=d.parent?getParent(d):d, ids=(src?.stops||d.availableStops||[]).slice().reverse().map(k=>k+100);
+ return [...new Set([...d.pick.filter(k=>ids.includes(k)),...ids])]
+}
+function returnPlan(){
+ const d=page==='receipt'?activeTrip():draftNow();
+ if(!d)return;
+ const child=childOf(d);
+ if(child){jumpTo(child);return}
+ const options=availableStops(d),existing=d.pick.filter(isBack),edit=!!(d.parent||existing.length);
+ const allowChoice=page==='ride'&&!d.parent&&!existing.length&&!d.revision;
+ const solo=!!d.parent||page==='receipt';
+ modal='returnPlan';working={d,solo,edit};
+ const rows=options.map((k,index)=>{
+   const v=d.cargo?.[k],on=existing.includes(k)||(!existing.length&&index===0);
+   return `<div class="backRow"><label class="backCheck"><input class="cb" type="checkbox" data-back="${k}" ${on?'checked':''}><span>${backAt(k)}</span></label>
+   <fieldset ${on?'':'disabled hidden'} aria-label="Груз · ${backAt(k)}">
+   ${field('Что забрать','cargo'+k,v?.title||'','placeholder="Например, тара" maxlength="64" pattern=".*\\S.*"')}
+   ${field('Мест','p'+k,v?.p||'','inputmode="numeric" type="number" step="1" min="1" max="2000" placeholder="0"')}
+   ${field('Вес, кг','kg'+k,v?.kg||'','inputmode="decimal" type="number" min="0.001" max="50000" step="0.001" placeholder="0"')}
+   ${field('Объём, м³','l'+k,v?v.l/1000:'','inputmode="decimal" type="number" min="0.001" max="1000" step="0.001" placeholder="0"')}
+   </fieldset></div>`
+ }).join('');
+ const choice=allowChoice?`<div class="backModes" role="group" aria-label="Как оформить возврат"><label><input type="radio" name="returnMode" value="join" checked>В этой заявке</label><label><input type="radio" name="returnMode" value="solo">Отдельный рейс</label></div>`:'';
+ popup(edit?'Адреса и груз на возврат':'Обратный рейс',`
+ ${choice}<p id="returnInfo"></p>
+ <div class="backPlace">${ic('house',19)}<div><small>Куда вернуть</small><b>${hub(d)}</b> · ${at(d.origin)}</div></div>
+ <div class="sect returnHeading"><h3>Откуда забрать</h3>${options.length?act('exampleCargo','Заполнить пример','link'):''}</div>
+ <form id="backForm">${rows||'<p>В исходном рейсе больше нет точек выгрузки.</p>'}</form>
+ <div id="backSum" aria-live="polite"></div>
+ ${sameReturn(d)?act('removeReturn','Убрать возврат из заявки','link removeReturn'):''}
+ `,act('saveReturn','Сохранить','primary','id="backApply"'),'Отмена','backDialog');
+ updateReturn();
+}
+function backSelection(){return $$('[data-back]:checked').map(e=>Number(e.dataset.back))}
+function updateReturn(){
+ const {d,edit}=working,radio=$('input[name="returnMode"]:checked');
+ if(radio){working.solo=radio.value==='solo';const notes=$('#pop .inlineNotes');if(notes)notes.outerHTML=modalNotes()}
+ $('#returnInfo').textContent=working.solo?(d.parent?'Забор по адресам исходного рейса. Порядок можно изменить в маршруте.':'Перенесём адреса и заказчика из '+d.id+'. Дату и машину можно выбрать отдельно.'):'Та же машина заберёт груз после выгрузки и вернётся на склад. Один запрос транспорта.';
+ const keys=backSelection();
+ for(const cb of $$('[data-back]')){
+  let f=cb.closest('.backRow').querySelector('fieldset');f.disabled=f.hidden=!cb.checked
+ }
+ const form=$('#backForm'),v=new FormData(form);
+ const t=totals(keys.map(k=>({kg:+v.get('kg'+k),l:Math.round(+v.get('l'+k)*1000),p:+v.get('p'+k)})));
+ $('#backSum').textContent=!keys.length?'Выберите хотя бы один адрес.':!t.bad.length?decl(keys.length,'адрес','адреса','адресов')+' · '+pack(t.p)+' · '+num(t.kg)+' кг · '+num(t.l/1000)+' м³':'Укажите груз и его параметры для каждого выбранного адреса.';
+ $('#backApply').textContent=edit?'Сохранить':working.solo?'Создать черновик':'Добавить к рейсу';
+ $('#backApply').disabled=!keys.length
+}
+function exampleCargo(){
+ const form=$('#backForm');
+ if(!backSelection().length&&$('[data-back]'))$('[data-back]').checked=true;
+ for(const k of backSelection()){
+  const demo=k%2?['Возвратная тара',4,48,0.8]:['Оборудование',2,96,1.2];
+  ['cargo','p','kg','l'].forEach((name,i)=>{const f=form.elements.namedItem(name+k);if(!f.value)f.value=demo[i]})
+ }
+ updateReturn()
+}
+function saveReturn(){
+ const form=$('#backForm'),keys=backSelection();
+ if(!keys.length||!form.reportValidity())return;
+ const {d,solo}=working,cargo={},data=new FormData(form);
+ for(const k of keys){
+   const title=data.get('cargo'+k).trim();
+   if(!title){form.elements.namedItem('cargo'+k).focus();return}
+   cargo[k]={title,p:+data.get('p'+k),kg:+data.get('kg'+k),l:Math.round(+data.get('l'+k)*1000)}
+ }
+ if(solo&&!d.parent){
+   const nextDay=new Date(d.when+'T12:00:00');nextDay.setDate(nextDay.getDate()+1);
+   const nextDate=[nextDay.getFullYear(),String(nextDay.getMonth()+1).padStart(2,'0'),String(nextDay.getDate()).padStart(2,'0')].join('-');
+   const r={id:'Р-'+st.next++,parent:d.id,availableStops:d.stops.slice(),origin:d.origin,stage:'ride',stops:[],ids:[],pick:keys,cargo,
+     when:nextDate<localDay(1)?localDay(1):nextDate,time:'09:00',truck:-1,loaders:{},lifts:{},notes:'',
+     company:d.company,cost:d.cost,name:d.name,phone:d.phone};
+   if(st.backDrafts==null)st.backDrafts={};st.backDrafts[r.id]=r;saved();dismiss();jumpTo(r);return
+ }
+ const order=[...d.pick.filter(k=>!isBack(k)||keys.includes(k)), ...keys.filter(k=>!d.pick.includes(k))];
+ if(!d.pick.some(isBack))order.splice(0,order.length,...keys,...d.pick);
+ d.pick=order;d.cargo=cargo;d.failure=false;
+ if(!d.parent)st.pick=order.slice();
+ if(d.truck>=0&&!fit(vehicles[d.truck],peak(d,tripRows())))d.truck=-1;
+ saved();dismiss();draw()
+}
+function removeReturn(){
+ const d=working.d;st.pick=d.pick.filter(k=>!isBack(k));d.pick=st.pick.slice();delete d.cargo;d.failure=false;saved();dismiss();if(!d.ids.length&&!d.pick.length)view('deliveries');else draw()
+}
+function discardBack(){
+ const d=draftNow();modal='discardBack';
+ popup('Удалить черновик '+d.id+'?',`<p>Исходный рейс ${d.parent} останется без изменений.</p>`,act('confirmBack','Удалить черновик','primary'))
+}
+function backWarning(d){
+ if(!d.parent&&!sameReturn(d)){
+  const child=childOf(d);
+  if(child?.request && (routeChanged(child,d)||child.when<d.when||child.when===d.when&&child.time<=d.time))
+   return ['openChild','Изменения затрагивают обратный рейс '+child.id+'. Сверьте адреса и время.','К возврату'];
+  return
+ }
+ const src=d.parent?getParent(d):d;
+ if(routeChanged(d,src))return ['returnPlan','В исходном рейсе изменились адреса. Проверьте забор.','Проверить адреса'];
+ if(d.parent&&src.when&&d.time.length===5&&(d.when<src.when||d.when===src.when&&d.time<=src.time))return ['focusTime','Обратная подача должна быть позже отправления '+d.parent+' ('+dayLabel(src.when)+', '+src.time+').','К подаче'];
+}
+function backAction(key,arg){
+ const d=page==='receipt'?activeTrip():draftNow();
+ switch(key){
+  case 'returnPlan':returnPlan();break;
+  case 'openChild':jumpTo(childOf(d));break;
+  case 'original':jumpTo(getParent(d));break;
+  case 'openBack':jumpTo(st.backDrafts?.[arg]);break;
+  case 'saveReturn':saveReturn();break;
+  case 'removeReturn':removeReturn();break;
+  case 'exampleCargo':exampleCargo();break;
+  case 'discardBack':discardBack();break;
+  case 'confirmBack':{const src=getParent(d);delete st.backDrafts[d.id];dismiss();saved();jumpTo(src);break}
+  default:return false
+ }
+ return true
+}
+document.addEventListener('change',e=>{
+ if(modal==='returnPlan'&&e.target.matches('[data-back],input[name="returnMode"]'))updateReturn()
+});
+document.addEventListener('input',e=>{if(modal==='returnPlan'&&e.target.closest('#backForm'))updateReturn()});
+
+const activeTrip=()=>st.trips.find(t=>t.id===detail);
+const stateName=t=>t.revision?'Правка заявки':t.failure?'Нет тарифа':!t.request?'Черновик':t.proposal?'Ждём согласования':({transit:'В пути',complete:'Завершён',sent:'Запрос отправлен',unknown:'Уточняем статус',diff:'Есть расхождения',asked:'Уточнение отправлено',assigned:'Машина назначена',missing:'Ждём данные'})[t.status];
+function tariffError(d){return `<div class="result alert"><div><h2>Тариф не найден. Запрос не отправлен</h2><p>${dayLabel(d.when)} · ${hub(d)} · ${truckName(vehicle(d,peak(d,tripRows())))}. Проверьте дату и машину или повторите проверку, не меняя рейс.</p></div></div>`}
+function submitRequest(){
+ if(page!=='ride'||!draftNow())return;
+ const d=draftNow(),rows=tripRows(),t=peak(d,rows),v=vehicle(d,t);
+ if(warning(d,rows,t,v)||d.failure){draw();return}
+ if(!d.revision&&st.event==='tariff'){
+   st.event='normal';d.failure=true;saved();view('ride');return
+ }
+ if(d.method&&d.method!=='Автомобиль'&&!d.confirmSpecial){
+   modal='special';popup('Запросить согласование?',`<p>${h(d.method)} · Доступность транспорта и стоимость проверит диспетчер. В заявке сохранятся настоящие адреса. Результат в макете условный.</p>`,act('specialConfirm','Запросить согласование','primary'));return
+ }
+ delete d.confirmSpecial;
+ const snapshot=copyDemo({...d,truck:v,rows,version:d.revision?d.revision+1:1,request:d.original||'ЗТ-'+(4831+st.trips.length),status:!d.revision&&st.event==='unknown'?'unknown':'sent'});
+ delete snapshot.pool;delete snapshot.revision;delete snapshot.original;
+ if(d.revision){
+   const live=st.trips.find(x=>x.id===d.id);
+   if(live.status!=='sent'||live.proposal){notice('Статус изменился. Проверьте запрос в реестре.');return}
+   if(!differences(live,snapshot).length){notice('Вы ещё не внесли изменений');return}
+   live.proposal=snapshot;
+ }else st.trips.unshift(snapshot);
+ for(const r of rows){
+   const original=st.rows.find(a=>a.id===r.id);
+   original.trip=d.id
+ }
+ if(st.event==='unknown')st.event='normal';
+ detail=d.id;
+ if(d.parent)delete st.backDrafts[d.id];
+ else{st.draft=null;st.chosen=(d.nextIds||[]).filter(id=>canSelect(st.rows.find(x=>x.id===id)));st.pick=[];resetFilters()}
+ saved();view('receipt')
+}
+function differences(a,b){
+ const map=t=>[
+  ['Состав',quantity(t)],['Подача',dayLabel(t.when)+' · '+t.time+' МСК'],['Транспорт',truckName(t.truck)],
+  ['Точки',stopList(t,t.rows).map(p=>p.name).join(' → ')],
+  ['Привлечение грузчиков',resources(t).filter(k=>t.loaders[k]).map(k=>resourceName(t,k)+' × '+t.loaders[k]).join(', ')],
+  ['Гидроборт',resources(t).filter(k=>t.lifts[k]).map(k=>resourceName(t,k)).join(', ')],['Груз',num(totals(t.rows).kg)+' кг, '+num(totals(t.rows).l/1000)+' м³, '+pack(totals(t.rows).p)],
+  ['Заказчик',[t.company,t.cost,t.name,t.phone].join(' · ')],['Указания',t.notes],['Срок',dayLabel(t.due||t.when)],['Договор',agreements[t.deal||0]],['Способ',t.method||'Автомобиль'],['Лимит',t.budget||''],['Исполнитель',[t.office,t.carrier].filter(Boolean).join(' · ')]];
+ const first=map(a),second=map(b);
+ const diffs=first.map(([key,v],i)=>[key,v,second[i][1]]).filter(([,v,v2])=>v!==v2);
+ const cargoSummary=t=>t.pick.map(k=>{const c=jobFor(t,k);return backAt(k)+' · '+c.title+' · '+pack(c.p)+' · '+num(c.kg)+' кг · '+num(c.l/1000)+' м³'}).join(', ');
+ if(cargoSummary(a)!==cargoSummary(b))diffs.push(['Забор',cargoSummary(a),cargoSummary(b)]);
+ const removed=a.ids.filter(id=>!b.ids.includes(id)),added=b.ids.filter(id=>!a.ids.includes(id));
+ if(removed.length||added.length)diffs.push(['Номера',removed.length?'Убрать '+removed.join(', '):'',added.length?'Добавить '+added.join(', '):'']);
+ const changed=a.rows.filter(r=>b.rows.some(m=>m.id===r.id&&(['dest','via','p','kg','l','flags','contents','recipient','phone','svc','hours','extra','packages','day','who'].some(k=>JSON.stringify(m[k])!==JSON.stringify(r[k])))));
+ if(changed.length)diffs.push(['Правки по доставкам',changed.map(d=>d.id).join(', '),'Параметры груза или точка выгрузки']);
+ return diffs
+}
+function editSent(){
+ const t=activeTrip();
+ if(!t||t.status!=='sent'||t.proposal)return;
+ if(t.parent){
+  if(st.backDrafts==null)st.backDrafts={};
+  if(!st.backDrafts[t.id]){
+    let clone=copyDemo({...t,revision:t.version,original:t.request,request:null,stage:'ride'});
+    delete clone.rows;st.backDrafts[t.id]=clone;saved()
+  }
+  jumpTo(st.backDrafts[t.id]);return
+ }
+ if(t.origin!==st.origin)goWarehouse(t.origin);
+ if(st.draft||st.pick.length||st.chosen.length){
+  if(st.draft?.id===t.id){view(st.chosen.length||st.pick.length?st.draft.stage:'deliveries');return}
+  view('deliveries');notice('Сначала завершите текущий подбор на этом складе.');return
+ }
+ let poolRows=copyDemo(st.rows);
+ for(let row of t.rows)Object.assign(poolRows.find(r=>r.id===row.id),row,{trip:undefined});
+ st.chosen=[...t.ids];st.pick=[...t.pick];
+ st.draft=copyDemo({...t,revision:t.version,original:t.request,request:null,pool:poolRows,stage:'ride'});
+ delete st.draft.rows;
+ day=0;term='';selectedOnly=false;saved();view('ride')
+}
+function discard(){
+ modal='discard';popup('Отменить правку?',`<p>Версия ${draftNow().revision} останется без изменений. Удалится только черновик правки.</p>`,act('cancelEdit','Отменить правку','primary'),'Продолжить правку')
+}
+function finishProposal(t,ok){
+ const active=ok?t.proposal:t;
+ if(ok){
+   st.trips[st.trips.indexOf(t)]=active;
+ }else delete t.proposal;
+ for(const row of st.rows)if(row.trip===t.id)delete row.trip;
+ for(const row of active.rows)Object.assign(st.rows.find(a=>a.id===row.id),row,{trip:t.id});
+ saved();draw();notice(ok?'Демо · Согласована версия '+active.version:'Осталась версия '+active.version)
+}
+function pairRows(changes,first,second){
+ return `<div class="pairs"><div><b>Параметр</b><b>${h(first)}</b><b>${h(second)}</b></div>${changes.map(([key,x,y])=>`<div><span>${h(key)}</span><span>${h(x||'—')}</span><strong>${h(y||'—')}</strong></div>`).join('')}</div>`
+}
+function gaps(t){
+ const i=resources(t).find(i=>t.loaders[i])??resources(t)[0],k=t.loaders[i]||0;
+ let [hour,min]=t.time.split(':').map(Number),other=hour>=21?hour-3:hour+3;
+ return [['Подача · МСК',t.time,String(other).padStart(2,'0')+':'+String(min).padStart(2,'0')],['Грузчики · '+resourceName(t,i),String(k),String(k===1?0:1)]]
+}
+function statusBlock(t){
+ const [title,sub,next,button]=({
+   sent:['Запрос '+t.request+' отправлен','Ожидаем ответа транспортного отдела. Машина пока не назначена.','respond','Проверить ответ'],
+   unknown:['Статус запроса неизвестен','Нет подтверждения регистрации. Проверьте исходную отправку. Повторный заказ заблокирован.','status','Проверить статус'],
+   assigned:['Машина назначена · '+t.request,'Водитель 01 · Фургон А 101 · '+dayLabel(t.when)+' в '+t.time+' МСК. Время и условия совпадают.','',''],
+   missing:['Ждём данные водителя и машины','Транспортный отдел взял запрос в работу. Данные назначения ещё не получены.','respond','Обновить данные'],
+   diff:['Условия отличаются · '+t.request,'Сверьте ответ с заявкой. Причина расхождения неизвестна.','clarify','Отправить уточнение'],
+   asked:['Уточнение отправлено · '+t.request,'Отправлены оба расхождения по тому же запросу. До ответа условия не подтверждены.','respond','Проверить ответ']
+ })[t.status];
+ if(t.proposal)return `<div class="result multi"><div><h2>Изменения отправлены на согласование</h2><p>До ответа действует версия ${t.version}. Для демонстрации выберите ответ транспортного отдела.</p>
+ ${pairRows(differences(t,t.proposal),'Версия '+t.version,'Предложение '+t.proposal.version)}
+ <div class="btns">${act('approve','Демо · Согласовано','borderbtn')}${act('reject','Демо · Отказано','borderbtn')}</div></div></div>`;
+ if(t.status==='sent'&&t.method&&t.method!=='Автомобиль')return `<div class="result multi"><div><h2>Запрошено согласование · ${t.request}</h2><p>${h(t.method)}. Условия перевозки уточняются.</p><div class="btns">${act('editSent','Изменить рейс','borderbtn')}${act('respond','Демо · Согласовано','borderbtn')}</div></div></div>`;
+ let revision=st.backDrafts?.[t.id]||st.draft?.id===t.id||st.parking?.[t.origin]?.draft?.id===t.id;
+ return `<div class="result multi ${['unknown','diff','missing'].includes(t.status)?'alert':''}"><div>
+ <div class="responseTop"><div><h2>${title}</h2><p>${sub}</p></div><div class="btns">
+ ${t.status==='sent'?act('editSent',revision?'Продолжить правку':'Изменить рейс','borderbtn'):''}
+ ${next&&!revision?act(next,button,'primary'):''}</div></div>
+ ${['diff','asked'].includes(t.status)?pairRows(gaps(t),'Запросили','Получили в ответ'):''}
+ ${t.status==='sent'&&!revision?act('responseMenu','Демо · Выбрать другой ответ','link simulator'):''}
+ </div></div>`
+}
+function receipt(){
+ const d=activeTrip(),t=d.rows.length?totals(d.rows):inbound(d);
+ return `<section class="wrap"><div class="pageTitle receiptTitle"><div class="spread smallgap">${iconBtn('trips','back','К рейсам')}<h1>${d.parent?'Обратный рейс':'Рейс'} ${d.id}</h1></div>
+ <div class="receiptActions">${returnAction(d,true)}${act('sheet',ic('file')+'Маршрутный лист','borderbtn')}</div></div>${relation(d)}${flightStatus(d)}
+ ${d.nextIds?.some(id=>st.chosen.includes(id))?'<div class="inlineInfo">Доставки для следующего рейса уже выбраны. '+act('nextBatch','Продолжить подбор','link')+'</div>':''}
+ ${d.ids.length?'<div class="postAct">'+act('manifest',ic('box',16)+'Состав рейса · '+cnt(d.ids.length),'link')+'<span>'+h(d.office||(d.origin?'Север':'Москва'))+' · '+h(d.carrier||'По договору')+'</span></div>':''}
+ <div class="layout">${routePanel(d,d.rows,false)}${settings(d,t,d.truck,false)}</div></section>`
+}
+function sheet(){
+ const pre=page==='ride';const d=pre?{...draftNow(),rows:tripRows(),truck:vehicle(draftNow(),peak(draftNow(),tripRows()))}:activeTrip(),items=stopList(d,d.rows);modal='sheet';
+ const text=`<article class="sheet">${pre?'<p><b>Предварительный лист · Черновик</b></p>':''}<h2>${d.parent?'Обратный рейс '+d.id+' к '+d.parent:'Рейс '+d.id} · Версия ${d.version||1} · ${dayLabel(d.when)}</h2><p>${h(d.method||'Автомобиль')} · Подача в ${h(d.time)} МСК · ${truckName(d.truck)} · ${quantity(d)}<br>Доставить до ${dayLabel(d.due||d.when)} · ${['assigned','transit','complete'].includes(d.status)?'Водитель 01 · А 101':'План · '+stateName(d)}</p>
+ <table><thead><tr><th>Точка и часы работы</th><th>Действие</th><th>Мест</th><th>Условия</th></tr></thead><tbody>
+ ${items.map(({i,kind,plan,name,back},j)=>{let k=i===99?d.origin:physical(i);return `<tr><td><b>${j+1}. ${depot(k)||k===0?stops[k][0]+' · ':''}${at(k)}</b><br>${stopContacts(d,k)}</td><td>${kind}${cargoPerStop(d,k)}${back?'<div class="returnLoad">'+h(back.title)+' · '+num(back.kg)+' кг · '+num(back.l/1000)+' м³</div>':''}</td><td>${plan}</td><td>${[d.loaders[i]?decl(d.loaders[i],'грузчик','грузчика','грузчиков'):'',d.lifts[i]?'Гидроборт':''].filter(Boolean).join(', ')||'—'}</td></tr>`}).join('')}</tbody></table>
+ <p>${h(d.notes)}</p><p>Демонстрационная форма. Адреса, контакты и часы работы условные.</p></article>`;
+ $('#print').innerHTML=text;popup(pre?'Предварительный маршрутный лист':'Маршрутный лист',text,act('print','Печать','primary'),'Закрыть','wide')
+}
+function responseMenu(){
+ modal='response';popup('Демо · Ответ перевозчика',`<p>Выберите, что придёт по текущему запросу.</p>${[['diff','Другое время и число грузчиков'],['missing','Нет данных водителя и машины'],['assigned','Машина назначена, условия совпали']].map(([key,title])=>act('answer:'+key,title+ic('right',16),'item')).join('')}`,'','Закрыть')
+}
+function about(){
+ modal='about';
+ popup('Демо-сценарии',`<p>Все данные вымышлены. Запросы остаются в браузере.</p>
+ <h3>Реестр доставок</h3><p>Для новой попытки откройте «Вернулись». Для габаритов нажмите «Состав» и выберите нужную доставку. В «Рейсах» есть примеры выдачи и возврата.</p>
+ ${act('moreStock','Добавить партию для демо','link')}<p>В реестре нажмите клавишу / для перехода к поиску.</p>
+ <h3>Откуда отправлять</h3><div class="btns">${act('goWarehouse:0','Московский склад','borderbtn')}${act('goWarehouse:5','После перевалки','borderbtn')}</div>
+ <h3>Забор и возврат</h3><p>Нажмите «Забрать груз» в доставках. Выберите несколько адресов или один для обратного вывоза. Забор можно добавить и после обычной развозки.</p><h3>Обратный рейс</h3><p>В маршруте нажмите «Создать обратный рейс». Выберите одну заявку или отдельный рейс. После отправки отдельный рейс можно создать из карточки рядом с маршрутным листом.</p>
+ <h3>Следующий запрос машины</h3>${[['normal','Обычная отправка'],['tariff','Не найден тариф'],['unknown','Нет подтверждения отправки']].map(([v,s])=>`<label class="item"><input type="radio" name="testEvent" value="${v}" ${st.event===v?'checked':''}><span style="margin-right:auto">${s}</span></label>`).join('')}
+ <h3>После отправки</h3><p>Измените рейс до взятия в работу или выберите ответ перевозчика в карточке. Правила согласования и данные интеграции условные.</p>
+ <div class="reset">${act('confirmReset','Начать демо заново','link')}</div>`,'','Закрыть')
+}
+function extraAction(key,arg){
+ let t=activeTrip(),d=draftNow();
+ switch(key){
+  case 'specialConfirm':dismiss();d.confirmSpecial=true;submitRequest();break;
+  case 'bulkAll':{let rest=$$('[data-bulk]:not(:checked)').length;$$('[data-bulk]').forEach(e=>e.checked=!!rest);bulkStats();break}
+  case 'bulk':bulkPick();break;
+  case 'applyBulk':applyBulk();break;
+  case 'pickup':pickup();break;
+  case 'applyJobs':applyJobs();break;
+  case 'goWarehouse':dismiss();goWarehouse(+arg);break;
+  case 'direct':case 'sample':prefill(key);break;
+  case 'plan':stage('ride');break;
+  case 'dispatch':if(pop.open)dismiss();stage('distribute');break;
+  case 'order':order();break;
+  case 'up':case 'down':move(arg,key==='up'?-1:1);break;
+  case 'applyOrder':d.stops=working.order;if(!d.parent)st.pick=working.pick;d.pick=working.pick.slice();saved();dismiss();draw();break;
+  case 'resume':if(st.origin!==+arg)goWarehouse(+arg);if(!st.chosen.length&&!st.pick.length)view('deliveries');else view(st.draft.stage||'distribute');break;
+  case 'editSent':editSent();break;
+  case 'tariff':d.failure=false;saved();draw();notice('Тариф найден. Теперь можно запросить машину.');break;
+  case 'discard':discard();break;
+  case 'cancelEdit':detail=d.id;if(d.parent)delete st.backDrafts[d.id];else{st.draft=null;st.chosen=[];st.pick=[];}dismiss();resetFilters();saved();view('receipt');break;
+  case 'approve':case 'reject':finishProposal(t,key==='approve');break;
+  case 'status':t.status='sent';saved();draw();break;
+  case 'responseMenu':responseMenu();break;
+  case 'answer':dismiss();t.status=arg;saved();draw();break;
+  case 'respond':t.status='assigned';saved();draw();break;
+  case 'clarify':t.status='asked';saved();draw();break;
+  default:return false
+ }
+ return true
+}
+
+// The new registry uses a dedicated storage key. The previous demo remains intact.
+const services=['Экспедиция','Курьер','Межскладская'];
+const flagNames=['Хрупкое','Не штабелировать','Только вертикально','Гидроборт','Срочно'];
+const truckSizes=[[310,180,215],[420,210,220],[620,245,245]];
+const agreements=['Региональный · до 5 т','Городской · до 3 т','Курьерский · до 1,5 т'];
+const caps=[5000,3000,1500];
+const fillRow=d=>{
+ const i=+d.id.replace(/\D/g,'');
+ if(d.doc==null)d.doc='ПС-'+(20000+i);if(d.svc==null)d.svc=services[i%3];if(d.contents==null)d.contents=['Техника','Мебель','Архивные короба','Расходные материалы'][i%4];
+ if(d.flags==null)d.flags=[];if(d.attempts==null)d.attempts=[];if(d.phone==null)d.phone='+7 (000) 000-'+String(i).padStart(4,'0').slice(-4);if(d.extra==null)d.extra='';
+ if(d.kind==null)d.kind='ВСП';if(d.hours==null)d.hours='09:00–18:00';
+ if(!d.packages)d.packages=[{type:'Коробка',n:d.p,kg:d.kg?d.kg/d.p:0,x:50,y:40,z:d.l/(2*d.p)}];
+ return d
+};
+function stockInit(){
+ if(st.locations)for(let [n,row] of Object.entries(st.locations))stops[+n]=row;
+ if(!st.stock){
+  if(st.rows.filter(x=>!x.origin&&!x.trip).length<50){
+   const more=generate().filter(x=>!x.origin&&x.day===1);
+   more.forEach((r,i)=>r.id='Д-'+(6101+i));st.rows.push(...more)
+  }
+  for(const x of st.rows)if(!x.kg&&!x.trip)x.kg=24;
+  const samples=generate().filter(x=>!x.origin);
+  for(const [index,k] of [2,19,50,53,61,65,21,24].entries()){
+   const d=copyDemo(samples[k]);d.id='Д-'+(7001+index);d.via=d.dest;
+   if(index<3){
+    d.returned=true;d.attempts=[{trip:'Р-'+(1241+index),date:localDay(-2),reason:['Получателя не было на месте','Нужен другой адрес','Закрыто до конца недели'][index],warehouse:'Московский склад'}]
+   }else if(index<7)d.trip='Р-1278';
+   else d.done='Р-1240';
+   st.rows.push(d)
+  }
+  const inFlight=st.rows.filter(x=>x.trip==='Р-1278');
+  st.trips.push({id:'Р-1278',request:'ЗТ-4819',status:'transit',version:1,origin:0,pick:[],ids:inFlight.map(x=>x.id),rows:copyDemo(inFlight),stops:[...new Set(inFlight.map(x=>x.via))],truck:0,time:'08:30',when:localDay(0),startTime:'08:42',loaders:{},lifts:{},notes:'',company:hub({origin:0}),cost:'МСК-041',name:'Логист 01',phone:'+7 (000) 000-00-01'});
+  st.stock=true
+ }
+ st.rows.forEach(fillRow);
+ for(const d of [...st.trips,...mainDrafts(),...relatedDrafts()]){
+   d.rows?.forEach(fillRow);d.proposal?.rows?.forEach(fillRow);
+   if(d.pool){d.pool.forEach(fillRow);for(const r of st.rows)if(!d.pool.some(o=>o.id===r.id))d.pool.push(copyDemo(r))}
+ }
+ saved()
+}
+const rowState=d=>d.returned?'returned':d.done?'done':d.trip?'active':'ready';
+const canSelect=d=>rowState(d)==='ready'&&(d.origin||0)===st.origin;
+const stateTitle={ready:'К отправке',active:'В рейсах',returned:'Вернулись',done:'Доставлены',all:'Все'};
+const stateRow=d=>({ready:d.attempts.length?'Повторная':'Упакована',active:d.trip,returned:'Возврат',done:'Доставлена'})[rowState(d)];
+const findRow=id=>pool().find(d=>d.id===id);
+const idDigits=s=>s.replace(/\D/g,'');
+const humanDate=d=>dayLabel(localDay(d.day),'short');
+const squash=s=>String(s||'').toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-9]+/g,'');
+const dimSummary=b=>[b.x,b.y,b.z].map(num).join(' × ')+' см';
+const unitVolume=b=>b.x*b.y*b.z/1e6;
+const stateRows=()=>pool().filter(d=>(d.origin||0)===st.origin);
+const addressLabel=d=>at(d.dest);
+const cargoText=d=>[d.contents,...d.flags,d.extra].filter(Boolean).join(' · ');
+const clockNow=()=>new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Moscow'});
+const historyRows=d=>d.attempts.map((a,i)=>`<div class="historyLine"><b>Попытка ${i+1} · ${a.trip}</b><small>${dayLabel(a.date)} · ${h(a.warehouse)} · ${h(a.reason)}</small>${a.retry?'<small>Повторная отправка запланирована на '+dayLabel(a.retry)+'</small>':''}</div>`).join('');
+function openOutcome(id){
+ const d=findRow(id),t=st.trips.find(t=>t.id===d?.trip);
+ if(!t||!['assigned','transit'].includes(t.status))return;
+ modal='outcome';working={id};
+ popup('Результат доставки '+id,`<p>${addressLabel(d)} · Рейс ${d.trip}</p><form id="outForm" class="fields clientFields">
+ <label class="field">Результат<select id="resultAction"><option value="returned">Возврат принят на складе</option><option value="done">Вручено получателю</option></select></label>
+ <div id="returnReason"><label class="field">Причина возврата<select name="reason">${['Получателя не было на месте','Нужен другой адрес','Получатель отказался','Не удалось попасть на объект','Другая причина'].map(s=>'<option>'+s+'</option>').join('')}</select></label>
+ <label class="field">Комментарий<input name="note" maxlength="160" placeholder="Что уточнить перед повторной отправкой"></label>
+ <p>Приёмка · ${hub(t)}. После подтверждения доставка станет доступна во вкладке «Вернулись».</p></div></form>`,act('saveOutcome','Подтвердить','primary'))
+}
+function saveOutcome(){
+ const d=findRow(working.id),t=st.trips.find(t=>t.id===d.trip);
+ if(!t||!['assigned','transit'].includes(t.status))return;
+ const isBack=$('#resultAction').value==='returned',fd=new FormData($('#outForm'));
+ if(isBack){
+  d.attempts.push({date:localDay(0),trip:t.id,reason:[fd.get('reason'),fd.get('note').trim()].filter(Boolean).join(' · '),warehouse:hub(t)});d.returned=true
+ }else d.done=t.id;
+ delete d.trip;
+ const live=st.rows.find(r=>r.id===d.id);Object.assign(live,copyDemo(d));delete live.trip;
+ if(t.outcomes==null)t.outcomes={};t.outcomes[d.id]=isBack?'Возврат':'Вручено';
+ t.status=t.ids.every(id=>t.outcomes[id])?'complete':'transit';if(t.startTime==null)t.startTime=clockNow();
+ if(t.status==='complete')t.finished=clockNow();
+ saved();dismiss();resetFilters();scope=isBack?'returned':'done';view('deliveries');notice(isBack?'Возврат принят · '+d.id:'Доставка вручена · '+d.id)
+}
+function tripsWithRows(){return [...st.trips,...mainDrafts()]}
+function goTrip(id){
+ const trip=tripsWithRows().find(x=>x.id===id);
+ if(!trip)return;dismiss();jumpTo(trip)
+}
+function readShipment(id){
+ const d=findRow(id);if(!d)return;
+ const t=st.trips.find(x=>x.id===(d.trip||d.done));
+ modal='readShipment';
+ popup('Доставка '+d.id,`<p>${d.doc} · ${d.svc} · ${stateRow(d)}</p>
+ <div class="backPlace">${ic('pin')}<div><b>${addressLabel(d)}</b><small>${h(d.who)} · ${h(d.recipient)} · ${h(d.phone)}</small></div></div>
+ <h3>${h(d.contents)}</h3><p>${pack(d.p)} · ${num(d.kg)} кг · ${num(d.l/1000)} м³</p>
+ ${d.packages.map(b=>`<p>${b.type} · ${b.n} шт. · ${dimSummary(b)}</p>`).join('')}
+ <p>${h([...d.flags,d.extra].filter(Boolean).join(' · '))}</p>${historyRows(d)}
+ ${t?act('toTrip:'+t.id,'Открыть рейс '+t.id+ic('right',16),'link'):''}`,
+ t&&['transit','assigned'].includes(t.status)?act('outcome:'+id,'Вручение или возврат','primary'):'','Закрыть')
+}
+function markDepart(){
+ const t=activeTrip();if(t?.status!=='assigned')return;t.status='transit';t.startTime=clockNow();t.departDate=localDay(0);saved();draw()
+}
+
+let scope='ready',filters={},sortBy='near',tripTerm='',tripStage='',tripScope='warehouse';
+const unique=arr=>[...new Set(arr)];
+const chipSet=()=>Object.entries(filters).flatMap(([k,a])=>a.map(v=>[k,v]));
+function resetFilters(){day=0;term='';selectedOnly=false;scope='ready';display='group';filters={};sortBy='near'}
+function matcher(d,q){
+ if(!q.trim())return true;
+ const words=[d.id,d.doc,d.who,d.recipient,d.svc,addressLabel(d),d.trip,d.done,d.contents,...d.flags,d.extra,...d.attempts.map(a=>a.trip)].map(squash);
+ const blob=words.join(' ');
+ return q.replace(/(\d{3})\s+(?=(?:ВСП\s*)?\d{3}\b)/gi,'$1,').split(/[,;\n]+/).some(s=>s.trim()&&(words.some(w=>w.includes(squash(s)))||s.trim().split(/\s+/).every(t=>blob.includes(squash(t)))))
+}
+function filtered(){
+ return stateRows().filter(d=>(!day||day===d.day)&&matcher(d,term)&&Object.entries(filters).every(([k,set])=>!set.length||
+ k==='flags'&&set.some(s=>d.flags.includes(s))||k==='city'&&set.includes(stops[d.dest][2])||set.includes(d[k])))
+}
+function shown(){
+ if(selectedOnly)return selected().filter(r=>matcher(r,term));
+ const a=filtered().filter(d=>scope==='all'||scope===rowState(d));
+ return a.sort((a,b)=>sortBy==='address'?addressLabel(a).localeCompare(addressLabel(b),'ru'):sortBy==='weight'?b.kg-a.kg:sortBy==='latest'?b.day-a.day:a.day-b.day)
+}
+function registry(){
+ return `<section class="wrap listpage stock">
+ <div class="pageTitle"><div class="pageName"><h1>Доставки</h1>${originPicker()}</div>
+ <div class="titlebuttons">${act('pickup',ic('turn',17)+(st.pick.length?'Забор · '+st.pick.length:'Забрать груз'),'borderbtn') }${act('paste',ic('clip',17)+'Вставить номера','borderbtn')}</div></div>
+ ${originNote()}<div id="states" class="states" aria-label="Статус доставки"></div>
+ <div class="searchLine">
+ <div class="search">${ic('search',18)}<input type="search" id="query" placeholder="Номер, документ, адрес, ВСП или получатель" aria-label="Поиск по доставкам" value="${h(term)}"></div>
+ ${act('filters',ic('sliders',17)+'Фильтры'+(chipSet().length?' · '+chipSet().length:''),'borderbtn'+(chipSet().length?' activeFilter':''))}
+ <label class="picker dates">${ic('date',16)}<span>${day?dayLabel(localDay(day),'short'):'Все даты'}</span>${ic('down',15)}<select id="when" aria-label="Дата отправки">${[0,...unique(stateRows().map(r=>r.day)).sort((a,b)=>a-b)].map(k=>`<option value="${k}" ${k===day?'selected':''}>${k?dayLabel(localDay(k)):'Все даты'}</option>`).join('')}</select></label>
+ </div>
+ <div id="pills"></div>
+ <div id="results"></div></section><footer id="selection" class="stockFooter"></footer>`
+}
+function showState(){
+ const all=filtered();
+ const tabs=['ready','active','returned','all'];
+ $('#states').innerHTML=tabs.map(k=>act('scope:'+k,stateTitle[k]+' <span>'+(k==='all'?all.length:all.filter(d=>rowState(d)===k).length)+'</span>',scope===k&&!selectedOnly?'selected':'',`aria-pressed="${scope===k&&!selectedOnly}"`)).join('');
+ $('#pills').innerHTML=selectedOnly?act('only','Только выбранные '+ic('x',15),'toggle'):
+ chipSet().map(([k,v],i)=>act('unfilter:'+i,h(v)+ic('x',14),'toggle')).join('')+(chipSet().length||day?act('wipe','Сбросить','link'):'')
+}
+function stockButton(d){
+ if(d.returned)return act('retry:'+d.id,'Отправить повторно','link repeat');
+ if(!canSelect(d))return act('shipment:'+d.id,'Подробнее'+ic('right',14),'link');
+ return act('edit:'+d.id,'Карточка'+ic('right',14),'link')
+}
+function stockLine(rows,mode,i){
+ const d=rows[0],t=totals(rows),isGroup=mode==='group',ok=canSelect(d),picked=rows.filter(x=>st.chosen.includes(x.id)).length,id=d.id;
+ const notes=unique(rows.map(r=>r.who)).join(', ').replace(/, ВСП /g,' и ');
+ const label=isGroup?addressLabel(d):id;
+ const reason=d.returned?d.attempts[d.attempts.length-1]?.reason:'';
+ const extra=unique(rows.flatMap(r=>r.flags));
+ const warn=rows.some(x=>x.attempts.length)&&ok?'Повторная':(extra.includes('Срочно')?'Срочно':t.bad.length?'Нет веса':'');
+ const time=unique(rows.map(humanDate));
+ return `<div class="srow ${picked?'picked':''} ${!ok?'locked':''}" ${ok?'data-row="'+rows.map(x=>x.id).join(',')+'"':''}>
+ <div class="smark">${ok?'<label class="scheck">'+box(rows,label)+'</label>':ic(d.returned?'turn':d.done?'check':'truck',18)}</div>
+ <div class="sloc">${isGroup?`<button class="rowOpen" data-a="inspect:${d.dest}">${label}</button><small>${h(notes)}${picked&&picked<t.n?' · Выбрано '+picked:''}${warn?' <em>'+warn+'</em>':''}</small>`:
+ `<button class="rowOpen" data-a="${d.returned?'retry':ok?'edit':'shipment'}:${id}">${id}<small>${h(d.doc)}</small></button>
+ <small>${addressLabel(d)} · ${h(d.who)}</small><small class="rowService">${h(d.svc)} · ${h(d.recipient)}</small>${reason?'<small class="reason">'+h(reason)+'</small>':''}`}</div>
+ <div class="sdate">${time.length>1?time[0]+' – '+time[time.length-1]:time[0]}</div>
+ <div class="samount">${isGroup?`<b>${t.n}</b>`:`<span class="state state-${rowState(d)}">${stateRow(d)}</span>`}</div>
+ <div class="sweight"><span>${pack(t.p)}</span><small>${t.bad.length?'Нет веса':num(t.kg)+' кг'} · ${num(t.l/1000)} м³</small></div>
+ <div class="saction">${isGroup?act('inspect:'+d.dest,'Состав'+ic('right',15),'link',`aria-label="Состав · ${label}"`):stockButton(d)}</div></div>`
+}
+function refresh(){
+ const all=shown(),ready=all.filter(canSelect),set=selected(),t=totals(set),mode=scope==='ready'||selectedOnly?display:'single',grouped=mode==='group',by=byDest(all);
+ const buckets=grouped?unique(all.map(d=>d.dest)).map(k=>by[k]):all.map(d=>[d]);
+ const picked=ready.filter(d=>st.chosen.includes(d.id)).length,other=filtered().filter(d=>rowState(d)!==scope);
+ const label=ready.length===picked?'Снять выбор':'Выбрать все '+ready.length;
+ showState();
+ const sortTitle=({near:'Сначала ближайшие',latest:'Сначала поздние',address:'По адресу',weight:'По весу'})[sortBy];
+ const toolbar=`${!available().length&&!term&&!day&&!chipSet().length?'<div class="inlineInfo">Все готовые доставки распределены. '+act('moreStock','Добавить партию для демо','link')+'</div>':''}<div class="lineTools"><label class="miniSort">${ic('sort',16)}${sortTitle}<select id="sorting" aria-label="Сортировка доставок">${['Сначала ближайшие','Сначала поздние','По адресу','По весу'].map((s,i)=>`<option value="${['near','latest','address','weight'][i]}" ${s===sortTitle?'selected':''}>${s}</option>`).join('')}</select></label>
+ ${scope==='ready'||selectedOnly?`<div class="switch">${act('group','По адресам',grouped?'on':'')}${act('single','По доставкам',grouped?'':'on')}</div>`:`<span class="muted">${cnt(all.length)}</span>`}</div>`;
+ const empty=term||day||chipSet().length?'По этим условиям доставок нет':selectedOnly?'Подбор пуст':scope==='ready'?'Все готовые доставки уже в рейсах':'В этом разделе пока нет доставок';
+ const fallback=selectedOnly?act('only','К списку','borderbtn'):scope!=='all'&&other.length?act('scope:all','Показать во всех статусах · '+other.length,'borderbtn'):'';
+ $('#results').innerHTML=toolbar+(all.length?`<div class="panel stable ${grouped?'groups':'individual'}">
+ <div class="srow shead"><div class="sloc">${ready.length?`<label class="scheck">${box(ready,label,'id="all"')}<span>${label}</span></label>`:'Доставка и адрес'}</div><div class="sdate">Отправка</div><div class="samount">${grouped?'Кол-во':'Статус'}</div><div class="sweight">Груз</div><div class="saction"></div></div>
+ ${buckets.map((a,i)=>stockLine(a,mode,i)).join('')}</div>`:`<div class="empty"><h2>${empty}</h2><div class="btns">${fallback}${act('resetFilters','Показать все доставки','borderbtn')}${!term&&!day&&!chipSet().length&&scope==='ready'?act('moreStock','Добавить партию для демо','link'):''}</div></div>`);
+ const hidden=t.n-picked;
+ $('#selection').innerHTML=`<div class="wrap foot"><div class="selectionText">${t.n||st.pick.length?`<div class="selname">${t.n?act('only','Выбрано '+t.n+' '+ic('right',14),'link'):act('pickup','Забор груза','link')}${iconBtn('clear','x','Снять весь выбор')}</div>
+ <span>${t.bad.length?'Без веса · '+t.bad.length:pack(t.n?t.p:inbound(st).p)+' · '+num(t.n?t.kg:inbound(st).kg)+' кг · '+num((t.n?t.l:inbound(st).l)/1000)+' м³'}${hidden?' <b class="amber">· Вне фильтра '+hidden+'</b>':''}</span>`:`<strong>${ready.length?'Выберите доставки':cnt(all.length)}</strong><span>${scope==='returned'?'Выберите доставку для повторной отправки':scope==='active'?'Откройте карточку, чтобы увидеть рейс':(ready.length?cnt(ready.length)+' · ':'')+decl(unique((ready.length?ready:all).map(d=>d.dest)).length,'адрес','адреса','адресов')}</span>`}</div>
+ ${scope==='returned'&&!st.chosen.length&&!st.pick.length?act('scope:ready','К отправке','borderbtn'):act(t.bad.length?'bad':'build',(t.bad.length?'Указать вес':st.draft?'К рейсу':'Создать рейс')+ic('arrow'),'primary',!t.n&&!st.pick.length?'disabled':'')}</div>`;
+ $$('[data-some]').forEach(x=>x.indeterminate=true)
+}
+function filterDialog(){
+ modal='filters';const rows=stateRows();
+ const options=[['city','Города',rows.map(r=>stops[r.dest][2])],['who','ВСП и получатели',rows.map(r=>r.who)],['svc','Услуги',services],['flags','Особые условия',flagNames]];
+ popup('Фильтры доставок',`<p>Можно выбрать несколько значений в каждом разделе.</p>
+ ${st.savedFilter?act('loadFilter','Мой подбор · '+h(st.savedFilter.label),'link') : ''}
+ <form id="filtersForm">${options.map(([k,label,vals])=>`<h3>${label}</h3><div class="tokens">${unique(vals).sort().map(v=>`<label><input type="checkbox" name="${k}" value="${h(v)}" ${filters[k]?.includes(v)?'checked':''}>${h(v)}</label>`).join('')}</div>`).join('')}
+ <label class="remember"><input class="cb" name="remember" type="checkbox">Сохранить этот набор фильтров</label></form>`,act('clearFilters','Сбросить','link')+act('useFilters','Показать','primary','id="useFilter"'))
+ updateFilter()
+}
+function chosenFilters(){
+ let fd=new FormData($('#filtersForm'));return Object.fromEntries(['city','who','svc','flags'].filter(k=>fd.has(k)).map(k=>[k,fd.getAll(k)]))
+}
+function updateFilter(){
+ const old=filters;filters=chosenFilters();const a=filtered().filter(d=>scope==='all'||rowState(d)===scope);filters=old;
+ $('#useFilter').textContent='Показать · '+a.length
+}
+function applyFilters(){
+ filters=chosenFilters();
+ if($('#filtersForm [name=remember]').checked)st.savedFilter={label:Object.values(filters).flat().join(', ')||'Без ограничений',filters:copyDemo(filters)};
+ saved();selectedOnly=false;dismiss();draw()
+}
+function moreStock(){
+ const n=st.origin?12:72,base=8000+st.rows.length;
+ const next=generate().filter(d=>(d.origin||0)===st.origin&&d.day===1);
+ next.forEach((d,i)=>{d.id='Д-'+(base+i);fillRow(d);st.rows.push(d);if(st.draft?.pool)st.draft.pool.push(copyDemo(d))});
+ saved();resetFilters();dismiss();view('deliveries');notice('Добавлено '+cnt(next.length))
+}
+
+
+const dimInput=(n,label,v,step='1',max=9999)=>field(label,n,num(v).replace(/\s/g,'').replace(',','.'),`type="number" step="${step}" min="${step}" max="${max}" inputmode="decimal"`);
+const option=(v,text,now)=>`<option value="${h(v)}" ${String(v)===String(now)?'selected':''}>${h(text)}</option>`;
+function packageLine(x){
+ return `<div class="packLine">
+ <div class="lineA"><label class="field">Упаковка<select name="type">${['Коробка','Паллета','Без упаковки','Ящик','Нестандартное место'].map(o=>option(o,o,x.type)).join('')}</select></label>
+ ${dimInput('n','Кол-во',x.n,'1',10000)}${dimInput('kg','Кг за место',x.kg,'0.001',50000)}
+ ${act('delPack',ic('x',16),'icon','aria-label="Удалить упаковку"')}</div>
+ <div class="lineB">${dimInput('x','Длина, см',x.x,'0.01') }${dimInput('y','Ширина, см',x.y,'0.01') }${dimInput('z','Высота, см',x.z,'0.01') }</div>
+ </div>`
+}
+function packagesNow(){
+ return $$('.packLine').map(el=>Object.fromEntries([...el.querySelectorAll('input,select')].map(e=>[e.name,e.name==='type'?e.value:+e.value])))
+}
+function packageTotals(packages){
+ const sum=f=>packages.reduce((n,b)=>n+f(b)*b.n,0);
+ return {p:sum(()=>1),kg:+sum(b=>b.kg).toFixed(3),l:+(1000*sum(unitVolume)).toFixed(4)}
+}
+function recalc(){
+ const pkgs=packagesNow(),s=packageTotals(pkgs);
+ const flags=$$('[name=flags]:checked').map(x=>x.value);
+ const fitIndex=vehicles.findIndex(m=>fit(m,{...s,boxes:pkgs,flags}));
+ $('#pkgSum').innerHTML=`<b>${pack(s.p)} · ${num(s.kg)} кг · ${num(s.l/1000)} м³</b><small>${!s.kg||!s.l?'Проверьте вес и размеры':fitIndex<0?'Нужна другая машина или разделение груза':'Для этой доставки подходит '+truckName(fitIndex).toLowerCase()}</small>`;
+ $$('.packLine [data-a=delPack]').forEach(e=>e.disabled=pkgs.length<2)
+}
+function edit(id,retry=false){
+ const d=findRow(id);if(!d)return;
+ if(d.trip||d.done){readShipment(id);return}
+ const prev=['inspect','members'].includes(modal)?{...working,originModal:modal}:null;
+ if(prev)prev.ids=$$('[data-choose]:checked').map(x=>x.dataset.choose);
+ editId=id;modal=retry||d.returned?'retry':'edit';working=prev;
+ const repeat=modal==='retry';
+ const places=stops.map((s,k)=>s&&k&&!depot(k)?option(k,at(k),d.dest):'').join('');
+ const details=`<label class="field">Адрес получателя<select name="dest" id="destEdit">${places}${option('new','＋ Указать новый адрес',d.dest)}</select></label>
+ <div id="customPlace" hidden><label class="field">Город<input name="town" maxlength="60" placeholder="Город"></label><label class="field">Улица, дом, офис<input name="street" maxlength="120" placeholder="Улица, дом"></label></div>
+ <div class="fields">
+ <label class="field">Тип получателя<select name="kind">${['ВСП','Внешний получатель','Склад'].map(v=>option(v,v,d.kind)).join('')}</select></label>
+ ${field('Подразделение или организация','who',d.who,'maxlength="55"')}
+ ${field('Контактное лицо','recipient',d.recipient,'maxlength="72"')}
+ ${field('Телефон','phone',d.phone,'type="tel" minlength="6" maxlength="32"')}
+ ${field('Время работы','hours',d.hours,'maxlength="40"')}
+ <label class="field">Выгрузка<select name="via">${option(0,'Напрямую',depot(d.via)?d.via:0)}${[5,6].filter(k=>k!==st.origin).map(k=>option(k,'Через '+stops[k][0],d.via)).join('')}</select></label></div>`;
+ popup(repeat?'Повторная отправка · '+id:'Доставка '+id,`<div class="rowTop"><span>${d.doc} · ${d.svc}</span><b>${repeat?'Возврат принят':stateRow(d)}</b></div>
+ ${repeat?historyRows(d)+'<p class="retryNote">Проверьте причину возврата и адрес. Номер доставки и история сохранятся.</p>':''}
+ <form id="editForm" class="shipForm">
+ <details class="fold" ${repeat?'open':''}><summary><span>Адрес и получатель<small>${addressLabel(d)} · ${h(d.recipient)}</small></span>${ic('down',17)}</summary>${details}</details>
+ <div class="fields"><label class="field">Дата отправки<input type="date" name="date" min="${localDay(1)}" required value="${localDay(repeat?1:d.day)}"></label><label class="field">Услуга<select name="svc">${services.map(s=>option(s,s,d.svc)).join('')}</select></label></div>
+ <details class="fold" ${repeat?'':'open'}><summary><span>Груз и габариты<small>${pack(d.p)} · ${num(d.kg)} кг · ${num(d.l/1000)} м³</small></span>${ic('down',17)}</summary>
+ ${field('Что везём','contents',d.contents,'maxlength="90"')}
+ <div id="packages">${d.packages.map(packageLine).join('')}</div>
+ ${act('addPack',ic('plus',15)+'Ещё тип упаковки','link')}
+ <div class="pkgSum" id="pkgSum" aria-live="polite"></div></details>
+ <details class="fold"><summary><span>Дополнительные атрибуты<small>${h(d.flags.join(' · ')||'Особые условия и комментарий')}</small></span>${ic('down',17)}</summary>
+ <div class="tokens">${flagNames.map(s=>`<label><input name="flags" type="checkbox" value="${s}" ${d.flags.includes(s)?'checked':''}>${s}</label>`).join('')}</div>
+ <label class="field">Комментарий для перевозчика<textarea name="extra" rows="2" maxlength="280" placeholder="Например, вход со двора">${h(d.extra)}</textarea></label>
+ </details>
+ ${!repeat&&d.attempts.length?'<details class="fold"><summary>История отправок'+ic('down',16)+'</summary>'+historyRows(d)+'</details>':''}
+ </form>`,act('saveEdit',repeat?'Добавить к отправке':'Сохранить','primary'),'Отмена','parcelDialog');recalc()
+}
+function saveEdit(){
+ const f=$('#editForm');
+ for(const el of f.querySelectorAll('input[type=text],input:not([type]),input[type=tel]'))el.value=el.value.trim();
+ for(const el of f.querySelectorAll('input,select'))if(!el.checkValidity()&&el.closest('details'))el.closest('details').open=true;
+ if(!f.reportValidity())return;
+ const fd=new FormData(f),v=Object.fromEntries(fd),packages=packagesNow(),m=packageTotals(packages),d=findRow(editId);
+ if(!d||d.trip||d.done)return;
+ if(!m.l||!m.kg||!m.p){$('#pkgSum').textContent='Заполните все размеры и вес каждого места';return}
+ if(v.dest==='new'){
+   if(stops.length>=99){notice('В демо справочник заполнен');return}
+   const k=stops.length;stops.push([h(v.street),h(v.who),h(v.town)]);if(st.locations==null)st.locations={};st.locations[k]=stops[k];v.dest=String(k)
+ }
+ const prev=working,repeat=d.returned;
+ const days=Math.round((Date.parse(v.date)-Date.parse(localDay(0)))/86400000);
+ Object.assign(d,m,{kind:v.kind,who:v.who,phone:v.phone,recipient:v.recipient,hours:v.hours,dest:+v.dest,via:+v.via||+v.dest,packages,flags:fd.getAll('flags'),contents:v.contents,svc:v.svc,day:days,extra:v.extra.trim()});
+ if(repeat){d.returned=false;d.attempts[d.attempts.length-1].retry=v.date;resetFilters();retain([d.id],true)}
+ if(prev){const keep=st.chosen.filter(id=>!prev.rows.some(d=>d.id===id));st.chosen=[...keep,...prev.ids]}
+ if(!st.chosen.length&&!st.pick.length){page='deliveries';selectedOnly=false}
+ sync();if(st.draft&&st.chosen.includes(d.id)&&d.flags.includes('Гидроборт'))st.draft.lifts[d.via]=true;
+ if(st.draft&&st.chosen.includes(d.id)&&st.draft.when<v.date)st.draft.when=v.date;
+ saved();dismiss();draw();notice(repeat?d.id+' добавлена в подбор · Попытка '+(d.attempts.length+1):'Параметры сохранены')
+}
+function stockAction(key,arg,btn){
+ switch(key){
+  case 'scope':scope=arg;selectedOnly=false;if(scope!=='ready'&&scope!=='all'&&!stateRows().some(d=>rowState(d)===scope))term='';draw();break;
+  case 'shipment':readShipment(arg);break;
+  case 'retry':edit(arg,true);break;
+  case 'filters':filterDialog();break;
+  case 'useFilters':applyFilters();break;
+  case 'wipe':filters={};day=0;selectedOnly=false;draw();break;
+  case 'unfilter':{const [key,val]=chipSet()[+arg];filters[key]=filters[key].filter(x=>x!==val);draw();break}
+  case 'clearFilters':filters={};day=0;dismiss();draw();break;
+  case 'loadFilter':filters=copyDemo(st.savedFilter.filters);dismiss();draw();break;
+  case 'toTrip':goTrip(arg);break;
+  case 'outcome':openOutcome(arg);break;
+  case 'saveOutcome':saveOutcome();break;
+  case 'depart':markDepart();break;
+  case 'moreStock':moreStock();break;
+  case 'addPack':$('#packages').insertAdjacentHTML('beforeend',packageLine({type:'Паллета',n:1,kg:1,x:120,y:80,z:100}));recalc();$('.packLine:last-child input[name=kg]').focus();break;
+  case 'delPack':btn.closest('.packLine').remove();recalc();break;
+  default:return false
+ }
+ return true
+}
+document.addEventListener('change',e=>{
+ const el=e.target;
+ if(el.id==='resultAction')$('#returnReason').hidden=el.value==='done';
+ if(el.id==='sorting'){sortBy=el.value;refresh()}
+ if(el.closest('#filtersForm'))updateFilter();
+ if(el.id==='destEdit'){
+  const n=el.value==='new';$('#customPlace').hidden=!n;$$('#customPlace input').forEach(x=>x.required=n);
+  if(!n){const match=pool().find(d=>d.dest===+el.value);if(match)for(const key of ['who','kind','phone','hours','recipient'])$('#editForm').elements.namedItem(key).value=match[key]}
+ }
+ if(el.closest('#editForm'))recalc()
+});
+document.addEventListener('input',e=>{if(e.target.closest('#editForm'))recalc()});
+
+function miniMap(d){
+ const ids=[...(d.ids.length?[d.origin,...d.stops]:[]),...d.pick.slice(joined(d)?1:0).map(physical),...(d.pick.length?[d.origin]:[])];
+ const pts=ids.map(k=>routeXY[k]);if(pts.length<2||pts.some(p=>!p))return '';
+ const xy=axis=>{const values=pts.map(p=>p[axis]);const lo=Math.min(...values),range=Math.max(...values)-lo;return values.map(x=>!range?0.5:(x-lo)/range)};
+ const X=xy(0),Y=xy(1);
+ const pos=ids.map((k,i)=>[25+X[i]*430,24+(1-Y[i])*124]);
+ return `<details class="fold"><summary>Схема остановок · демо ${ic('down',16)}</summary>
+ <svg viewBox="0 0 480 172" role="img" aria-label="Последовательность остановок на условной схеме" style="border-radius:12px;background:#f1f7f3;width:100%;margin-bottom:10px">
+ <polyline points="${pos.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#76ad94" stroke-width="2.5" stroke-dasharray="6 4"/>
+ ${pos.map(([x,y],i)=>`<g transform="translate(${x},${y})"><circle r="12" fill="${i?'#006943':'#203d30'}" stroke="white" stroke-width="2"/><text text-anchor="middle" y="4" font-size="12" fill="white">${i}</text></g>`).join('')}</svg>
+ <p>${ids.map((k,i)=>i+'. '+(depot(k)||k===0?stops[k][0]:at(k))).join('<br>')}</p><small>Схема условная, не для навигации.</small></details>`
+}
+
+function fitIssue(m,t){
+ const index=vehicles.indexOf(m),dims=truckSizes[index];
+ if(m.kg>(t.capLimit||Infinity))return 'Вне договора';
+ if(t.kg>m.kg)return 'Перевес';
+ if(t.l>m.cap*1000)return 'Мало объёма';
+ if(t.boxes?.some(b=>{
+   const [length,width,height]=dims;
+   return b.z>height||Math.max(b.x,b.y)>length||Math.min(b.x,b.y)>width
+ }))return 'Малы габариты';
+ if((t.floor||0)>dims[0]*dims[1])return 'Мало места на полу';
+ return ''
+}
+function fitsNote(d,rows){
+ const t=peak(d,rows),best=vehicles.findIndex(m=>fit(m,t));
+ return `<span class="sub">${best<0?'Уточните параметры груза и договор':agreements[d.deal||0]}</span>`
+}
+const routeXY=[[0,0],[6,2],[5,6],[9,9],[10,7],[1,17],[2,-13],[17,65],[-50,70],[4,-34],[3,4],[12,3],[-1,4],[-8,14]];
+function estimate(d){
+ if(d.method&&d.method!=='Автомобиль')return null;
+ const ids=[...(d.ids.length?[d.origin,...d.stops]:[]),...d.pick.slice(joined(d)?1:0).map(physical),...(d.pick.length?[d.origin]:[])];
+ let k=0;
+ for(let i=1;i<ids.length;i++){
+  const a=routeXY[ids[i-1]],b=routeXY[ids[i]];if(!a||!b)return null;
+  k+=Math.hypot(a[0]-b[0],a[1]-b[1])
+ }
+ const km=Math.round(k*1.22),minutes=Math.round(km*1.5+ids.length*15);
+ return {km,minutes,text:km+' км · '+(minutes>=60?Math.floor(minutes/60)+' ч ':'')+minutes%60+' мин'}
+}
+function routeCalc(d,can){
+ const info=estimate(d);
+ return `<div class="travel"><div>${info?'≈ '+info.text+' · демо':'Расстояние не задано'}</div>${act('routeCheck',info&&info.minutes>480?'Дольше 8 ч · Проверить':'Расчёт и разделение','link')}</div>`
+}
+function proposalGroups(d,rows){
+ const batches=[];let buf=[];
+ for(const k of d.stops){
+  for(const row of rows.filter(r=>r.via===k)){
+   const a=[...buf,row],x={...d,pick:[],ids:a.map(r=>r.id),stops:unique(a.map(r=>r.via))};
+   if(buf.length&&(!vehicles.some(m=>fit(m,peak(x,a)))||estimate(x)?.minutes>480)){
+    batches.push(buf);buf=[]
+   }
+   buf.push(row)
+  }
+ }
+ if(buf.length)batches.push(buf);
+ return batches
+}
+function routeCheck(){
+ const d=page==='receipt'?activeTrip():draftNow(),a=d.rows||tripRows(),info=estimate(d);
+ const allowed=page==='ride'&&!d.parent&&!d.revision&&!d.pick.length&&!childOf(d)&&a.length>1;
+ modal='routeCheck';
+ const batches=proposalGroups(d,a);
+ popup('Расчёт маршрута',`<p>${info?'<b>'+info.text+'</b> · оценка на условной схеме. Приняты 40 км/ч и 15 минут на остановку. Пробки и графики приёмки не учтены.':'Для этого адреса или способа перевозки нет оценки пути. Согласуйте маршрут с перевозчиком.'}</p>
+ ${info?miniMap(d):''}
+ <p>${info&&info.minutes>480?'Маршрут дольше условной смены 8 часов. ':''}${batches.length>1?'По длительности или вместимости предложено групп — '+batches.length+'.':''}</p>
+ ${allowed?`<h3>Оставить в этом рейсе</h3><p>Остальные доставки перейдут в подбор следующего рейса после отправки текущего. Можно менять количество для каждого адреса.</p>
+ <div id="partition">${d.stops.map(k=>{const set=a.filter(r=>r.via===k);
+ return `<label class="partition"><span>${depot(k)?stops[k][0]:at(k)}</span><input type="number" min="0" max="${set.length}" required data-part="${k}" value="${batches[0].filter(r=>r.via===k).length}"> из ${set.length}</label>`}).join('')}</div>
+ <div id="sumSplit" class="pkgSum"></div>`:'<p>Для рейса с забором или связанной заявкой состав проверяется отдельно. Автоматического разделения нет.</p>'}`,allowed?act('splitRoute','Разделить','primary','id="splitOK"'):'','Закрыть');
+ if(allowed)splitPreview()
+}
+function splitPreview(){
+ const d=draftNow(),a=selected(),toNext=[];let invalid=false;
+ for(const el of $$('[data-part]')){if(!el.checkValidity())invalid=true;toNext.push(...a.filter(r=>r.via===+el.dataset.part).slice(+el.value))}
+ const remain=a.filter(r=>!toNext.includes(r)),t=totals(remain);
+ $('#sumSplit').textContent=invalid?'Проверьте количество для каждой точки.':'В этом рейсе · '+cnt(t.n)+' · '+num(t.kg)+' кг. В следующий · '+toNext.length+'.';
+ $('#splitOK').disabled=invalid||!remain.length||!toNext.length;
+ return toNext.map(r=>r.id)
+}
+function splitRoute(){
+ const ids=splitPreview();if($('#splitOK').disabled)return;
+ st.draft.nextIds=unique([...(st.draft.nextIds||[]),...ids]);
+ retain(ids,false);st.draft.stage='ride';st.draft.truck=-1;saved();dismiss();draw()
+}
+const allTrips=()=>[...relatedDrafts(),...mainDrafts(),...st.trips];
+function flightStatus(t){
+ if(t.status==='transit'||t.status==='complete'){
+  const ready=t.status==='complete';
+  return `<div class="result multi"><div><div class="responseTop"><div><h2>${ready?'Рейс завершён':'В пути'} · ${t.request}</h2><p>Выезд в ${t.startTime||'—'} МСК · Отмечено ${Object.keys(t.outcomes||{}).length} из ${t.ids.length}${ready?' · Завершён в '+t.finished:''}</p></div>${act('manifest','Состав и результат','borderbtn')}</div></div></div>`
+ }
+ return statusBlock(t)+(t.status==='assigned'&&t.ids.length?`<div class="postAct">${act('depart','Отметить выезд','link')}${act('manifest','Вручение или возврат','link')}</div>`:'')
+}
+function progress(d){
+ const done=d.status==='complete',live=d.status==='transit';
+ return `<small>${done?'Завершён · '+(d.finished||'—'):live?'Выезд · '+d.startTime:'Срок · '+dayLabel(d.due||d.when,'short')}</small>`
+}
+function tripRowsHTML(){
+ const all=allTrips().filter(d=>(tripScope==='any'||d.origin===st.origin)&&(!tripStage||tripStage==='draft'&&!d.request||tripStage===d.status&&d.request)&&matcherTrip(d,tripTerm));
+ if(!all.length)return `<div class="empty"><h2>По этим условиям рейсов нет</h2>${act('allFlights','Все рейсы','borderbtn')}</div>`;
+ return `<div class="panel overview">${all.map(d=>{
+  const rows=d.rows||(d.pool||st.rows).filter(x=>d.ids.includes(x.id)),v=vehicle(d,peak(d,rows)),over=(d.due||d.when)<localDay(0)&&d.status!=='complete';
+  const dests=d.stops.map(k=>depot(k)?stops[k][0]:at(k)),summary=d.parent||!d.stops.length?(d.pick.length?backAt(d.pick[0])+' → ':'')+hub(d):dests[0]+(dests.length>1?' и ещё '+(dests.length-1):'');
+  return `<button type="button" class="tripline" data-a="${d.request?'detail:'+d.id:d.parent?'openBack:'+d.id:'resume:'+d.origin}">
+  <span><b>${d.id}</b><small>${d.request||d.original||'Черновик'}</small>${d.parent?'<small class="green">Обратный к '+d.parent+'</small>':sameReturn(d)?'<small class="green">С возвратом</small>':''}</span>
+  <span>${summary}<small>${quantity(d)}</small></span><span>${dayLabel(d.when)} · ${d.time}${progress(d)}<small>${h(d.name)}</small></span>
+  <span>${truckName(v)}<small>${loadSummary(d)}</small></span><span class="state ${over||!d.request||['diff','unknown','missing'].includes(d.status)?'draft':''}">${stateName(d)}${over?' · Просрочен срок':''}</span>${ic('right',17)}</button>`}).join('')}</div>`
+}
+function matcherTrip(d,s){
+ const v=squash(s);return !v||[d.id,d.request,d.name,hub(d),...d.ids,...d.stops.map(k=>at(k)),...d.pick.map(backAt)].some(x=>squash(x).includes(v))
+}
+function trips(){
+ return `<section class="wrap"><div class="pageTitle"><h1>Рейсы</h1>${act('home','К доставкам'+ic('arrow',17),'borderbtn')}</div>
+ <div class="tripTools"><div class="search">${ic('search',16)}<input type="search" placeholder="Рейс, заявка, доставка, адрес" aria-label="Поиск рейсов" id="tripSearch" value="${h(tripTerm)}"></div>
+ <select id="tripFilter" aria-label="Статус рейса">${Object.entries({'':'Все статусы',draft:'Черновики',sent:'Отправлены',assigned:'Назначены',transit:'В пути',complete:'Завершены',unknown:'Уточняем статус',diff:'Расхождения',asked:'Уточнение',missing:'Ждём данные'}).map(([v,s])=>option(v,s,tripStage)).join('')}</select>
+ <select id="tripWh" aria-label="Склад рейса">${option('warehouse',hub(st),tripScope)}${option('any','Все склады',tripScope)}</select></div>
+ <div id="tripRows">${tripRowsHTML()}</div></section>`
+}
+function manifest(){
+ const t=activeTrip();modal='manifest';
+ popup('Состав рейса '+t.id,`<p>${cnt(t.rows.length)} · ${pack(totals(t.rows).p)} · Версия ${t.version}</p>
+ <div class="search inner">${ic('search',16)}<input id="manifestQuery" type="search" placeholder="Номер, документ, адрес или ВСП"></div>
+ <details class="fold"><summary>Сверить со списком ${ic('down',16)}</summary><textarea id="matchList" rows="3" placeholder="Вставьте номера доставок или документов"></textarea><div id="matchResult"></div></details><div id="manifestSet"></div>`,'','Закрыть','wide');manifestSearch()
+}
+function manifestSearch(){
+ const t=activeTrip(),a=t.rows.filter(d=>matcher(d,$('#manifestQuery').value));
+ $('#manifestSet').innerHTML=`<div class="muted">${cnt(a.length)}</div>`+a.map(d=>`<div class="item"><span><b>${d.id}</b> · ${h(d.who)}<small>${d.doc} · ${addressLabel(d)}</small><small>${h(cargoText(d))} · ${num(d.kg)} кг</small></span>
+ <span class="amount">${t.outcomes?.[d.id]||(['assigned','transit'].includes(t.status)&&findRow(d.id)?.trip===t.id?act('outcome:'+d.id,'Отметить','link'):pack(d.p))}</span></div>`).join('');
+ const tokens=$('#matchList').value.split(/[\s,;]+/).filter(Boolean);
+ const hits=new Set(),miss=[],repeats=[];
+ for(const v of tokens){const d=t.rows.find(r=>matchesCode(r,v));if(!d)miss.push(v);else if(hits.has(d.id))repeats.push(v);else hits.add(d.id)}
+ const extras=t.ids.filter(v=>!hits.has(v));
+ $('#matchResult').innerHTML=tokens.length?`<p class="pkgSum">Совпало ${hits.size} из ${tokens.length} строк.${miss.length?'<br>Не вошли в рейс · '+h(miss.join(', ')):''}${repeats.length?'<br>Повторы · '+h(repeats.join(', ')):''}${extras.length?'<br>Только в рейсе · '+extras.join(', '):''}</p>`:''
+}
+function stopContacts(d,k){
+ const a=d.rows.filter(r=>r.via===k);
+ if(a.length&&!depot(k))return unique(a.map(r=>[h(r.who),h(r.recipient),h(r.hours),h(r.phone)].join(' · '))).join('<br>');
+ return '08:00–18:00 · +7 (000) 000-10-'+String(k).padStart(2,'0')
+}
+function cargoPerStop(d,k){
+ const names=unique(d.rows.filter(r=>r.via===k).map(cargoText));
+ return names.length?'<small>'+names.map(h).join('<br>')+'</small>':''
+}
+function travelAction(key,arg){
+ switch(key){
+  case 'routeCheck':routeCheck();break;
+  case 'splitRoute':splitRoute();break;
+  case 'nextBatch':resetFilters();selectedOnly=true;view('deliveries');break;
+  case 'manifest':manifest();break;
+  case 'allFlights':tripScope='any';tripTerm=tripStage='';draw();break;
+  default:return false
+ }
+ return true
+}
+document.addEventListener('change',e=>{
+ if(e.target.id==='tripFilter'){tripStage=e.target.value;$('#tripRows').innerHTML=tripRowsHTML()}
+ if(e.target.id==='tripWh'){tripScope=e.target.value;$('#tripRows').innerHTML=tripRowsHTML()}
+ if(e.target.id==='deal')renderModels()
+});
+document.addEventListener('input',e=>{
+ const id=e.target.id;if(id==='tripSearch'){tripTerm=e.target.value;$('#tripRows').innerHTML=tripRowsHTML()}
+ if(id==='manifestQuery'||id==='matchList')manifestSearch();
+ if(e.target.matches('[data-part]'))splitPreview()
+});
+function modelList(d,t,v){
+ const best=vehicles.findIndex(x=>fit(x,t));
+ return vehicles.map((m,i)=>`<label class="model"><input type="radio" name="truck" value="${i}" ${i===v&&fit(m,t)?'checked':''} ${!fit(m,t)?'disabled':''} required><span><b>${truckName(i).replace('Фургон ','')}</b><small>${truckSizes[i].join(' × ')} см</small><small>${fitIssue(m,t)||(i===best?'Рекомендуем':'Подходит')}</small></span></label>`).join('')
+}
+function renderModels(){
+ const d=draftNow(),t=peak(d,tripRows());t.capLimit=caps[+$('#deal').value];
+ const v=vehicles.findIndex(m=>fit(m,t));
+ $('#modelList').innerHTML=modelList(d,t,v);
+ $('#dealWarning').textContent=v===-1?'В этом договоре подходящей машины нет. Смените договор или разделите груз.':'';
+ $('#vehicleApply').disabled=v===-1&&+$('#deal').value!==(d.deal||0)
+}
+
+const findings={
+ searchStock:['Подбор по одному ВСП занимал время','Фильтры сочетают города, ВСП и услуги. Поиск понимает номера документов. Выбор сохраняется.'],
+ repeatStock:['Вернувшуюся доставку нельзя отправить повторно','Подтверждаем возврат и добавляем ту же доставку к следующей отправке. Сохраняем номер, причину и рейс.'],
+ dimensions:['Паллета не входит в кузов','Можно задать размеры каждого вида упаковки. При подборе сравниваем вес, объём и габариты места с кузовом. Проверка укладки предварительная.'],
+ contact:['Ошибка в адресе или контакте','Исправляем данные в карточке. Для нового адреса нужно отдельно проверить правила согласования.'],
+ rules:['Условия зависят от договора','Доступный тоннаж меняется при выборе договора. В макете все ограничения условные.'],
+ progress:['Неясно, что происходит после назначения','Видны план подачи, факт выезда и результат по доставкам. Для договорных сроков нужно подтвердить правила.'],
+ check:['После отправки сложно сверить номера','Сверяем список с сохранённой версией рейса. Видно, что не вошло и что встретилось дважды.'],
+ splitDemo:['Маршрут не соответствует плану','Оценку времени и расстояния считаем по условной схеме. Решение о разделении принимает логист.'],
+ linked:['Обратный рейс заводили с нуля','Переносим адреса выгрузки и заказчика. Для отдельной машины создаём связанный рейс со своим грузом и датой.'],
+ round:['Туда и обратно оформляли две заявки','В черновике можно добавить возврат той же машиной. При совпадении адресов показываем выгрузку и забор одной остановкой.'],
+ direction:['Фактическое направление писали в комментарии','Обратный рейс начинается у отправителя груза. В маршрутном листе видно, что забрать и на какой склад вернуть.'],
+ select:['Большой список приходится собирать по частям','Можно отметить все доставки по фильтру или выбрать целые адреса. Выбор сохраняется при поиске.'],
+ paste:['Неясно, какие номера не добавились','Считаем каждую строку. Показываем повторы, отмену, незнакомый номер и занятость в другом рейсе.'],
+ match:['Сложно проверить состав рейса','Под каждым адресом видны номера и получатели. Можно проверить и убрать одну доставку.'],
+ together:['Один адрес, разные получатели','Остановка общая, но у каждой доставки остаются свой получатель и номер.'],
+ actual:['Груз уже на другом складе','Показываем склад последней приёмки, документ и исходный рейс. Запрос идёт в отдел этого склада.'],
+ from:['Рейс мог начаться не с того склада','Выбор склада ограничивает список фактическим местом груза. Пример доступен на складе Север.'],
+ mix:['В одном рейсе несколько направлений','Логист видит конечные адреса и выбирает, что везти напрямую, а что через каждый склад.'],
+ path:['План логиста не совпадает с автоматическим','Порядок можно изменить вручную. Оценки времени в пути демонстрационные.'],
+ split:['Адреса назначали по очереди','Можно изменить сразу несколько адресов и сверить итог по каждому складу.'],
+ trips:['Заборы разбивали на несколько заявок','В одну поездку можно добавить несколько заборов и общую точку возврата. Условия договора ещё нужно проверить.'],
+ reverse:['Обратное направление писали в комментарии','При отдельном вывозе машина едет от первого адреса забора на склад. Сейчас это демонстрационный сценарий.'],
+ mass:['Вес и объём приходилось вводить ещё раз','Суммы берём из упаковок. При изменении состава пересчитываем их и предлагаем машину по двум параметрам.'],
+ client:['Для проверки заказчика открывали отдельный шаг','Подставляем данные склада. Контакт и центр затрат можно проверить и изменить в том же рейсе.'],
+ load:['Грузчиков указывали текстом','Для каждой точки есть количество грузчиков и гидроборт. Передачу полей нужно проверить с перевозчиком.'],
+ change:['Ради нового адреса пересоздавали рейс','В черновик можно добавить доставку на новый адрес и сохранить остальные данные.'],
+ edit:['Неясно, когда ещё можно внести правку','В демо до взятия в работу предлагаем новую версию. До согласования действует исходная. Правила нужно утвердить.'],
+ status:['Запрос машины путали с её назначением','Разделяем отправку, ответ отдела и назначение. Номер запроса связан с рейсом.'],
+ cond:['Условия машины искали по карточкам','Показываем машину, грузчиков и гидроборт прямо в реестре рядом со статусом.'],
+ time:['Время или грузчики расходятся','Сравниваем заявку и ответ по конкретным полям. Уточнение привязано к исходному запросу. Причина расхождения неизвестна.'],
+ missing:['Не приходят данные назначения','Отличаем ожидание данных от подтверждённого назначения. Обновляем существующий запрос.'],
+ price:['Из-за тарифа приходилось начинать заново','Сохраняем состав, показываем условия проверки и повторяем её в том же рейсе. Причину ошибки макет не определяет.'],
+ wait:['Непонятно, ушёл ли запрос','Сначала проверяем статус исходной отправки. До ответа кнопки повторного заказа нет.'],
+ document:['Маршрутный лист длинный и неполный','Одна строка на остановку. Выводим телефон, часы, грузовые места и условия. В листе указан номер версии.'],
+ size:['В данных о грузе не хватало веса','Вес, места и объём можно поправить в доставке. Если нет веса, сначала предлагаем его указать.']
+};
+function explanations(keys,mini=false){
+ const list=keys.map(k=>findings[k]).filter(Boolean);
+ if(!list.length)return '';
+ return `<details class="notesBox ${mini?'inlineNotes':''}" ${!mini&&!st.hideNotes?'open':''}><summary>${ic('info',16)}Какие проблемы решаем ${ic('down',15)}</summary><div class="points" style="--cols:${list.length}">${list.map(([p,s])=>`<div><b>${p}</b><p>${s}</p></div>`).join('')}</div></details>`
+}
+function paintNotes(){
+ const d=draftNow(),t=activeTrip();
+ let ks=page==='deliveries'?scope==='returned'?['repeatStock','contact','dimensions']:['searchStock','select',st.origin?'actual':'repeatStock']:page==='distribute'?['mix','split',st.origin?'actual':'trips']:page==='ride'?[d.failure?'price':d.revision?'edit':d.pick.length?'trips':'mass',d.pick.length?'reverse':'load',d.revision?'change':'client']:page==='trips'?['progress','cond','check']:t.proposal?['edit','change']:[({transit:'progress',complete:'progress',unknown:'wait',diff:'time',asked:'time',assigned:'status',missing:'missing',sent:'edit'})[t.status],t.status==='sent'?'status':'document'];
+ const shownTrip=page==='ride'?d:page==='receipt'?t:null;
+ if(shownTrip?.parent)ks=[shownTrip.failure?'price':shownTrip.revision?'edit':'linked','direction',page==='receipt'?'document':'load'];
+ else if(shownTrip&&sameReturn(shownTrip))ks=['round','trips',page==='ride'?'load':'document'];
+ else if(shownTrip?.ids.length&&ks.length<3)ks.push('linked');
+ $('#research').innerHTML=explanations(ks);
+ $('#research details').ontoggle=e=>{if(!e.target.isConnected)return;st.hideNotes=!e.target.open;saved()}
+}
+function modalNotes(){
+ return explanations(({filters:['searchStock'],routeCheck:['splitDemo'],retry:['repeatStock','contact'],outcome:['repeatStock'],manifest:['check'],returnPlan:working?.solo?['linked','direction']:['round','linked'],bulk:['split'],pickup:['trips','reverse'],paste:['paste'],members:['match','together'],inspect:['match','together'],transport:['rules','load'],client:['client'],sheet:['document'],order:['path'],edit:['dimensions','contact'],weights:['mass'],switch:['from'],discard:['edit'],response:['time','missing']})[modal]||[],true)
+}
+
+const pop=$('#pop');
+if(typeof pop.showModal!=='function'){
+ pop.hidden=true;
+ pop.style.cssText='position:fixed;inset:0;top:5vh;left:0;right:0;bottom:5vh;margin:auto;background:white;height:fit-content;z-index:2000;box-shadow:0 0 0 100vmax rgba(15,35,27,.32)';
+ pop.showModal=function(){this.hidden=false;this.open=true;this.setAttribute('open','');document.body.style.overflow='hidden'};
+ pop.close=function(){this.open=false;this.removeAttribute('open');this.hidden=true;document.body.style.overflow=''};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pop.open)dismiss()});
+}
+function popup(title,body,ok='',cancel='Отмена',cls=''){
+ if(!pop.open)lastFocus=document.activeElement;
+ pop.className=cls;
+ pop.innerHTML=`<div class="dh"><h2 id="modal-heading">${h(title)}</h2>${iconBtn('close','x','Закрыть')}</div><div class="db">${body}${modalNotes()}</div><div class="df">${act('close',cancel,'borderbtn')}${ok}</div>`;
+ if(!pop.open)pop.showModal();pop.querySelector('[autofocus]')?.focus()
+}
+function dismiss(){pop.close();modal='';working=null;pop.innerHTML='';if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true})}
+pop.addEventListener('cancel',e=>{e.preventDefault();dismiss()});
+pop.addEventListener('click',e=>{if(e.target===pop){let r=pop.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss()}});
+document.addEventListener('input',e=>{
+ const el=e.target;
+ if(el.id==='query'){term=el.value;if(!term&&scope==='all'&&!selectedOnly)scope='ready';if(term&&scope==='ready'&&!selectedOnly&&!filtered().some(canSelect)&&filtered().length)scope='all';refresh()}
+ if(el.id==='pasteBox')preview();
+ if(el.id==='weightSearch')weightRows();
+ if(el.id==='rideTime'){
+   let val=el.value;
+   if(/^\d{4}$/.test(val))val=val.slice(0,2)+':'+val.slice(2);
+   if(el.value!==val)el.value=val;
+   draftNow().time=val;saved();$('#bottom').innerHTML=bottom()
+ }
+});
+document.addEventListener('paste',e=>{
+ if(pop.open||page!=='deliveries')return;
+ const s=e.clipboardData?.getData('text')?.trim();if(!s)return;
+ if(e.target.id==='query'&&(!/\b\d{4,5}\b/.test(s)||/ВСП/i.test(s)))return;
+ if(e.target.matches('input')&&(!/[\n,;\t]/.test(s)&&!/\b\d{4}\s+\D*\d{4}/.test(s)))return;
+ e.preventDefault();showImport(s)
+});
+document.addEventListener('change',e=>{
+ const el=e.target;
+ if(el.dataset.ids){retain(el.dataset.ids.split(','),el.checked);refresh()}
+ if(el.id==='when'){day=Number(el.value);selectedOnly=false;draw()}
+ if(el.dataset.choose)memberStats();
+ if(el.id==='rideDay'){const dx=draftNow();if(!dx.due||dx.due===dx.when)dx.due=el.value;dx.when=el.value;saved();draw()}
+ if(el.dataset.dest)assign(+el.dataset.dest,+el.value);if(el.dataset.job)pickupUpdate();if(el.id==='warehouse')switchOrigin(+el.value);if(el.name==='testEvent'){st.event=el.value;saved();dismiss();draw()}
+});
+document.addEventListener('submit',e=>{e.preventDefault();pop.querySelector('.df .primary')?.click()});
+document.addEventListener('click',e=>{
+ if(!e.target.closest)return;
+ const btn=e.target.closest('[data-a]');
+ if(!btn){
+  let row=e.target.closest('[data-row]');if(!row||e.target.closest('label,input')||window.getSelection()?.toString())return;
+  const ids=row.dataset.row.split(',');retain(ids,!ids.every(id=>st.chosen.includes(id)));refresh();return
+ }
+ let [key,arg]=btn.dataset.a.split(':');
+ if(stockAction(key,arg,btn)||travelAction(key,arg)||backAction(key,arg)||extraAction(key,arg))return;
+ switch(key){
+  case 'home':view('deliveries');break;
+  case 'add':resetFilters();view('deliveries');break;
+  case 'trips':tripTerm=tripStage='';tripScope='warehouse';view('trips');break;
+  case 'resume':if(!st.chosen.length&&!st.pick.length){view('deliveries');notice('Выберите доставки для черновика')}else view(st.draft.stage||'distribute');break;
+  case 'detail':detail=arg;view('receipt');break;
+  case 'group':case 'single':display=key;draw();break;
+  case 'resetFilters':resetFilters();scope=available().length?'ready':'all';draw();break;
+  case 'clear':st.pick=[];retain(st.chosen,false);draw();break;
+  case 'only':selectedOnly=!selectedOnly;term='';draw();window.scrollTo(0,0);break;
+  case 'paste':showImport();break;
+  case 'example':{const ids=available().slice(0,st.origin?2:60).map(r=>r.id);$('#pasteBox').value=[...ids,ids[0],...(st.origin?['Д-4101']: [ids[1],'Д-4298','Д-4299']),'Д-9999'].filter(Boolean).join('\n');preview();break}
+  case 'applyPaste':applyPaste();break;
+  case 'inspect':case 'members':inspect(+arg,key==='members');break;
+  case 'chooseAll':{let b=working.ids.length<working.rows.length;$$('[data-choose]').forEach(x=>x.checked=b);memberStats();break}
+  case 'saveMembers':saveMembers();break;
+  case 'build':build();break;
+  case 'bad':edit(totals(selected()).bad[0]);break;
+  case 'edit':edit(arg);break;
+  case 'saveEdit':saveEdit();break;
+  case 'later':draftNow().when=localDay(Math.max(1,...tripRows().map(x=>x.day)));saved();draw();break;
+  case 'focusTime':$('#rideTime').focus();break;
+  case 'weights':weights();break;
+  case 'transport':transport();break;
+  case 'applyTransport':{
+   const f=$('#vehicleForm');if(!f.reportValidity())return;
+   const vals=new FormData(f),d=draftNow();d.deal=+vals.get('deal');d.due=vals.get('due');d.method=vals.get('method');d.budget=vals.get('budget');d.carrier=vals.get('carrier');d.office=vals.get('office');const best=vehicles.findIndex(x=>fit(x,peak(d,tripRows())));
+   d.truck=!vals.has('truck')||+vals.get('truck')===best?-1:+vals.get('truck');
+   d.notes=vals.get('notes').trim();for(let i of resources(d)){d.loaders[i]=Number(vals.get('w'+i));d.lifts[i]=vals.has('l'+i)||tripRows().some(r=>r.via===i&&r.flags?.includes('Гидроборт'))}
+   saved();dismiss();draw();break
+  }
+  case 'client':client();break;
+  case 'applyClient':{
+   let f=$('#clientForm');for(let el of f.elements)el.value=el.value.trim();
+   if(!f.reportValidity())return;
+   Object.assign(draftNow(),Object.fromEntries(new FormData(f)));saved();dismiss();draw();break
+  }
+  case 'send':submitRequest();break;
+  case 'sheet':sheet();break;
+  case 'print':window.print();break;
+  case 'about':about();break;
+  case 'confirmReset':modal='confirm';popup('Начать демо заново?','<p>Выбор доставок, черновик и тестовые рейсы этой версии сбросятся.</p>',act('reset','Начать заново','primary'));break;
+  case 'reset':st=fresh();stockInit();resetFilters();saved();dismiss();view('deliveries');break;
+  case 'close':dismiss();break
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(pop.open||page!=='deliveries'||e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input,textarea,select'))return;
+ if(e.key==='/'){e.preventDefault();$('#query')?.focus()}
+});
+stockInit();
+draw();
+</script></body></html>
